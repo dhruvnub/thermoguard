@@ -4,11 +4,15 @@
 
 ThermoGuard is an offline Windows application for reviewing motor thermography. Explore real FLIR recordings, inspect a hotspot, compare the temperature across regions, and export an inspection report. A separate Fault Lab shows how two experimental classifiers perform on held-out study data.
 
-[Run locally](#run-on-windows) · [Try the demo](#try-the-demo) · [Explore the datasets](datasets/README.md) · [Mock 2 PowerPoint](docs/ThermoGuard-Mock-2-Standard.pptx)
+**[Open the live demo](https://dhruvnub.github.io/thermoguard/)** · [Run locally](#run-on-windows) · [Try the demo](#try-the-demo) · [Explore the datasets](datasets/README.md) · [Mock 2 PowerPoint](docs/ThermoGuard-Mock-2-Standard.pptx)
 
 ![ThermoGuard dashboard displaying a real FLIR study with a thermal preview, measured peak and temperature trend](qa/monitor.png)
 
-## Try the demo
+## Browser demo
+
+The [online demo](https://dhruvnub.github.io/thermoguard/) replays real FLIR sensor grids, lets you adjust alert thresholds and inspection region, and downloads the selected grid as CSV. Use the Windows app for camera input, file uploads, Fault Lab models, session history, and PDF reports.
+
+## Try the Windows app
 
 | Try this | What you will see |
 | --- | --- |
@@ -58,3 +62,4 @@ The evidence includes [29 automated tests and eight browser checks](qa/acceptanc
 ## Data credits
 
 The original FLIR and BNUT studies are distributed under CC BY 4.0. The dataset guides document the original files, converted grids, derived outputs, and research citations. [FLIR study](https://doi.org/10.17632/pymtdhfzbj.2) · [BNUT study](https://doi.org/10.17632/m4sbt8hbvk.3) · [BNUT paper](https://doi.org/10.1109/ICSPIS51611.2020.9349599)
+

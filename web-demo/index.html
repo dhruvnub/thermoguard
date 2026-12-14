@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ThermoGuard · Online demo</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f3ee;color:#173037;font:16px system-ui,sans-serif}main{max-width:1120px;margin:auto;padding:36px 24px 60px}header,nav,.controls{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{border-bottom:1px solid #d8dfda;padding-bottom:18px}a{color:#146758}h1{font-size:clamp(2.2rem,5vw,4rem);line-height:1;margin:32px 0 14px;letter-spacing:-.055em}h2{font-size:1.2rem;margin:0 0 12px}p{line-height:1.55}.grid{display:grid;grid-template-columns:1.55fr 1fr;gap:18px;margin-top:20px}.card{background:white;border:1px solid #e0e4dc;border-radius:18px;padding:20px;min-width:0}.frame{position:relative;background:#101019;border-radius:12px;overflow:hidden;margin:14px 0}.frame canvas,.frame img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain}.frame [hidden]{display:none}canvas{image-rendering:auto}button,select,input{font:inherit;padding:9px 12px;border:1px solid #bdccc4;border-radius:9px;background:white;color:inherit}button{cursor:pointer}button.primary,button[aria-pressed=true]{background:#146758;color:white;border-color:#146758}button:hover{filter:brightness(.93)}button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #d46b37;outline-offset:2px}label{display:grid;gap:5px}input[type=number]{width:100%}input[type=range]{width:100%;accent-color:#146758}.metrics{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:18px 0}.metrics div{background:#f1f5f0;padding:10px;border-radius:9px}.metrics strong{display:block;font-size:1.3rem}.critical{color:#a92c13}.warning{color:#985300}.normal{color:#146758}.peak{font-size:2.8rem;font-weight:750;letter-spacing:-.05em}.muted{color:#56696a}#plot{width:100%;height:95px;display:block}footer{padding-top:20px}@media(max-width:720px){.grid{grid-template-columns:1fr}main{padding:22px 16px}.controls{justify-content:flex-start}}@media(prefers-reduced-motion:no-preference){.card{animation:arrive .28s ease-out both}button{transition:filter .16s}@keyframes arrive{from{opacity:.4;translate:0 6px}to{opacity:1;translate:0}}}
+</style>
+<main>
+<header><strong>ThermoGuard</strong><nav><a href="https://github.com/dhruvnub/thermoguard">Source and Windows app</a></nav></header>
+<h1>Induction motor thermal monitor</h1>
+<p class="muted">Replay real FLIR recordings and test how temperature thresholds flag unusual heating. This browser demo uses recorded data.</p>
+<div class="grid">
+<section class="card"><div class="controls"><h2>Thermal recording</h2><select id="group" aria-label="Study group"></select></div>
+<div class="frame"><canvas id="heat" width="640" height="480" aria-label="Fixed-scale thermal map with a marker on the hottest pixel" role="img"></canvas><img id="original" hidden alt="Original FLIR camera frame"></div>
+<div class="controls"><div><button id="mapBtn" aria-pressed="true">Heatmap</button> <button id="photoBtn" aria-pressed="false">FLIR photo</button></div><button class="primary" id="play">Play recording</button></div>
+<input type="range" id="position" min="0" value="0" aria-label="Recording frame"><div class="muted" id="frameId"></div>
+</section>
+<section class="card"><h2>Frame analysis</h2><p class="muted">Peak in the selected region</p><div class="peak" id="peak">—</div><strong id="status" role="status">Loading recording…</strong>
+<div class="metrics"><div>Mean<strong id="mean">—</strong></div><div>Contrast<strong id="contrast">—</strong></div></div>
+<label>Analysis region<select id="region"><option value="full">Full frame</option><option value="center">Centre third</option></select></label>
+<div class="metrics"><label>Warning °C<input id="warning" type="number" value="70"></label><label>Critical °C<input id="critical" type="number" value="90"></label></div>
+<p class="muted">Contrast is peak minus the 75th percentile. A contrast of 20 °C or more triggers a warning. Alerts indicate scene measurements.</p>
+<h2>Recording peak trend</h2><svg id="plot" viewBox="0 0 320 95" preserveAspectRatio="none" role="img" aria-label="Peak temperatures over the sampled recording"></svg>
+<button id="download">Download frame CSV</button></section>
+</div>
+<footer class="muted">Replay uses a subset of the original frames. Time between frames is simulated. Heatmap scale is fixed from 20 °C to 120 °C. Dataset by Kulkarni, Kundu and Simha, CC BY 4.0. <a href="https://doi.org/10.17632/pymtdhfzbj.2">Dataset source</a></footer>
+</main><script type="module" src="./demo.js"></script></html>
