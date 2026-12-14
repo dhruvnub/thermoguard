@@ -1056,3 +1056,62 @@ dialog[open] {
     transition: none !important;
   }
 }
+
+/* Keep source selection in one place on the monitor. */
+.quick-sources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 18px;
+}
+.quick-sources button { min-height: 44px; }
+.heading { margin-bottom: 16px; }
+.motion-title { margin: 0; }
+
+/* Animate navigation and analysis changes without replaying on live polling. */
+@media (prefers-reduced-motion: no-preference) {
+  .workspace-view > :is(.monitor, .records, .filter, .faultlab),
+  .workspace-view .gallery > article {
+    animation: workspace-arrive 260ms ease-out both;
+  }
+  .workspace-view .trend,
+  .workspace-view .faultlab .flgrid:nth-of-type(3) {
+    animation: workspace-arrive 310ms 55ms ease-out both;
+  }
+  .gallery article:nth-child(3n + 2) { animation-delay: 35ms; }
+  .gallery article:nth-child(3n) { animation-delay: 70ms; }
+  dialog[open] .modal { animation: workspace-arrive 230ms ease-out both; }
+  dialog[open]::backdrop, .backdrop { animation: backdrop-in 180ms ease-out both; }
+  aside.open { animation: drawer-in 220ms ease-out both; }
+  .reading-status { animation: status-in 240ms ease-out both; }
+  .faultlab .flbar i {
+    display: block;
+    height: 100%;
+    transform-origin: left;
+    animation: score-in 360ms ease-out both;
+  }
+  aside nav a svg { transition: transform 160ms ease; }
+  aside nav a[aria-current="page"] svg { transform: translateX(2px); }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .gallery article { transition: box-shadow 180ms ease, translate 180ms ease; }
+  .gallery article:hover { translate: 0 -2px; box-shadow: 0 8px 22px #1d202514; }
+  .gallery article img { transition: filter 180ms ease; }
+  .gallery article:hover img { filter: brightness(1.08); }
+}
+@keyframes workspace-arrive {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes backdrop-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes drawer-in {
+  from { translate: -100% 0; }
+  to { translate: 0 0; }
+}
+@keyframes status-in {
+  from { opacity: 0; scale: .94; }
+  to { opacity: 1; scale: 1; }
+}
+@keyframes score-in { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
+.faultlab .flbar i { display: block; height: 100%; }

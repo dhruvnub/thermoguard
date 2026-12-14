@@ -1,3 +1,6 @@
+import BlurText from "./react-bits/BlurText";
+import AnimatedContent from "./react-bits/AnimatedContent";
+import { useReducedMotion } from "motion/react";
 import { useState, useEffect, useRef } from "react";
 import { createRoot } from "react-dom/client";
 import {
@@ -14,7 +17,6 @@ import {
   FlaskConical,
   Menu,
   X,
-  Radio,
 } from "lucide-react";
 import "@fontsource-variable/dm-sans/index.css";
 import "@fontsource-variable/manrope/index.css";
@@ -44,6 +46,7 @@ const empty: Store = {
   settings: { warning: 70, critical: 90, rise: 20, roi: "full" },
 };
 function App() {
+  const reduceMotion = useReducedMotion();
   const [state, setState] = useState(empty),
     [frames, setFrames] = useState<Frame[]>([]),
     [page, setPage] = useState(location.hash.slice(1)),
@@ -180,6 +183,7 @@ function App() {
               {p.id === "alerts" && count > 0 && <em>{count}</em>}
             </a>
           ))}
+          {current.id !== "monitor" && <>
           <small>Sources</small>
           <button onClick={examples}>
             <Layers />
@@ -193,6 +197,7 @@ function App() {
             <FileUp />
             Import file
           </button>
+          </>}
         </nav>
         <div className="bottom">
           <button
@@ -242,30 +247,21 @@ function App() {
             </a>
           </div>
           <div className="heading">
-            <div>
-              <div className="eyebrow">
-                <Radio />
-                Induction motor diagnostics
-              </div>
-              <h1>{current.title}</h1>
-            </div>
-            {current.id === "monitor" && (
-              <div className="row">
-                <button className="btn" onClick={examples}>
-                  <Layers />
-                  Examples
-                </button>
-                <button
-                  className="dark"
-                  onClick={() => setModal("Import file")}
-                >
-                  <FileUp />
-                  Import file
-                </button>
-              </div>
-            )}
+            <h1 aria-label={current.title} key={current.id}>
+              {reduceMotion ? current.title : <BlurText text={current.title} trigger="load"
+                distance={7} blur={4} delay={45} stepDuration={0.13} />}
+            </h1>
             {current.id === "dataset" && <b>{frames.length} study images</b>}
           </div>
+          {current.id === "monitor" && (() => {
+            const controls = <div className="quick-sources" aria-label="Analysis sources">
+              <button className="dark" onClick={() => setModal("Import file")}><FileUp />Import file</button>
+              <button onClick={() => setModal("Connect camera")}><Camera />Camera</button>
+              <button onClick={examples}><Layers />Examples</button>
+            </div>;
+            return reduceMotion ? controls : <AnimatedContent trigger="mount" distance={8} duration={0.32}
+              delay={0.06} initialOpacity={0.65}>{controls}</AnimatedContent>;
+          })()}
           {(offline || error || state.error) && (
             <div className="error" role="alert">
               {offline
@@ -287,7 +283,7 @@ function App() {
               Processing…
             </div>
           )}
-          <div className="enter" key={current.id}>
+          <div className="workspace-view" key={current.id}>
             {current.id === "monitor" ? (
               <Monitor
                 state={state}
@@ -325,3 +321,4 @@ function App() {
   );
 }
 createRoot(document.getElementById("root")!).render(<App />);
+

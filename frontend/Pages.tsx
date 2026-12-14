@@ -72,13 +72,14 @@ export function Data({ frames, post }: { frames: Frame[]; post: Post }) {
           </>
         )}
       </div>
+      <p className="dataset-note">The number printed on each FLIR photo is the camera reticle reading. Frame peak is the highest temperature anywhere in the sensor grid. The camera palette can rescale between photos.</p>
       <div className="gallery">
         {list.slice(page * 12, page * 12 + 12).map((f) => (
           <article key={f.id} className="card">
             <img src={"/api/data/" + f.id + ".jpg"} alt={f.id} loading="lazy" />
             <header>
               <b>{f.id}</b>
-              <span>{fmt(f.peak)}</span>
+              <span title="Highest temperature anywhere in the embedded sensor grid">Frame peak {fmt(f.peak)}</span>
             </header>
             <p>{groups[f.group]}</p>
             <div className="row">
@@ -572,3 +573,4 @@ export function Modal({
     </dialog>
   );
 }
+

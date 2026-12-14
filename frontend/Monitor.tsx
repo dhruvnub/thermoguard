@@ -368,7 +368,7 @@ export function Monitor({
                 <small>{visual ? "pp" : "°C"}</small>
               </div>
             </div>
-            <span className={"tag " + status}>{status}</span>
+            <span key={status} className={"tag reading-status " + status}>{status}</span>
           </div>
           {!visual &&
             a &&
@@ -471,3 +471,4 @@ export function Monitor({
     </>
   );
 }
+
