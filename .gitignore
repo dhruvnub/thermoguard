@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.db
+*.db-*
+*.log
+.venv/
+node_modules/
+.env
+*.tmp
+*.tsbuildinfo
+/ThermoGuard*.zip
+/docs/slides/
+/qa-temp/
+/build/
+/release/
+/.taste-skill/
+

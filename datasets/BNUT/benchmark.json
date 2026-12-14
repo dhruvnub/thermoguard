@@ -1,0 +1,3167 @@
+{
+  "labels": [
+    "Healthy",
+    "Cooling fan",
+    "Stuck rotor",
+    "Stator winding"
+  ],
+  "counts": [
+    25,
+    28,
+    30,
+    286
+  ],
+  "folds": [
+    {
+      "fold": 0,
+      "train": 250,
+      "test": 97,
+      "accuracy": 0.711340206185567,
+      "balanced": 0.9066666666666667,
+      "macro_f1": 0.7759562841530054,
+      "confusion": [
+        [
+          7,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          7,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          8,
+          0
+        ],
+        [
+          28,
+          0,
+          0,
+          47
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "train": 235,
+      "test": 90,
+      "accuracy": 0.7333333333333333,
+      "balanced": 0.9142857142857143,
+      "macro_f1": 0.7673234811165845,
+      "confusion": [
+        [
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          7,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          7,
+          0
+        ],
+        [
+          23,
+          0,
+          1,
+          46
+        ]
+      ]
+    },
+    {
+      "fold": 2,
+      "train": 230,
+      "test": 95,
+      "accuracy": 0.7789473684210526,
+      "balanced": 0.8524774774774775,
+      "macro_f1": 0.7788891813635167,
+      "confusion": [
+        [
+          4,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          7,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          8,
+          0
+        ],
+        [
+          19,
+          0,
+          0,
+          55
+        ]
+      ]
+    },
+    {
+      "fold": 3,
+      "train": 260,
+      "test": 87,
+      "accuracy": 0.7126436781609196,
+      "balanced": 0.9067164179104478,
+      "macro_f1": 0.7737416315397967,
+      "confusion": [
+        [
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          7,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          7,
+          0
+        ],
+        [
+          25,
+          0,
+          0,
+          42
+        ]
+      ]
+    }
+  ],
+  "accuracy": 0.7344173441734417,
+  "balanced": 0.896083916083916,
+  "macro_f1": 0.7750659896383197,
+  "confusion": [
+    [
+      23,
+      0,
+      0,
+      2
+    ],
+    [
+      0,
+      28,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      30,
+      0
+    ],
+    [
+      95,
+      0,
+      1,
+      190
+    ]
+  ],
+  "majority": {
+    "accuracy": 0.7750677506775068,
+    "balanced": 0.25,
+    "macro_f1": 0.2183206106870229,
+    "confusion": [
+      [
+        0,
+        0,
+        0,
+        25
+      ],
+      [
+        0,
+        0,
+        0,
+        28
+      ],
+      [
+        0,
+        0,
+        0,
+        30
+      ],
+      [
+        0,
+        0,
+        0,
+        286
+      ]
+    ]
+  },
+  "unique": 368,
+  "items": [
+    {
+      "path": "IR-Motor-bmp/A&B50/291.bmp",
+      "group": "A&B50",
+      "label": 3,
+      "fold": 0,
+      "hash": "ef4987cc02b55a0a6a695130a4bc0be0fffd3171522f3b464a1470de71d29bcb",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&B50/292.bmp",
+      "group": "A&B50",
+      "label": 3,
+      "fold": 0,
+      "hash": "9cb6b50e852e3994aa434498c93edb0f0a57a5e77d83997f5b736019f82f323f",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&B50/293.bmp",
+      "group": "A&B50",
+      "label": 3,
+      "fold": 0,
+      "hash": "7951d89c7298cb1e04a23f4b4217848b9417822105000c2a5b0c3c4c0d60e83f",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&B50/294.bmp",
+      "group": "A&B50",
+      "label": 3,
+      "fold": 0,
+      "hash": "f11f8993300ab8a70ad2b19e00686e6e9cf24c45a3801a05c088c05ae8902f08",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&B50/295.bmp",
+      "group": "A&B50",
+      "label": 3,
+      "fold": 0,
+      "hash": "54b637f56f2abe24f3ce6b0ee0165dda88d18844a584792e19646ef7b87c653f",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&B50/296.bmp",
+      "group": "A&B50",
+      "label": 3,
+      "fold": 0,
+      "hash": "1ab5e1dd6b953f5baa252a6add6df665014b3222ec05b01686ded18b0c0a03b6",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&B50/297.bmp",
+      "group": "A&B50",
+      "label": 3,
+      "fold": 0,
+      "hash": "27d8bfe74a1b0ac488edd47d1adecece9915b24508c04fa95280ef992b373e68",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&B50/298.bmp",
+      "group": "A&B50",
+      "label": 3,
+      "fold": 0,
+      "hash": "214510567c8572462be33b3696fecc2478f5a35bd9ca6706c5269fef1eede993",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&B50/299.bmp",
+      "group": "A&B50",
+      "label": 3,
+      "fold": 0,
+      "hash": "870739c093cd222fa37501b88935995a0cb883aabbf275a6c39479e0fa97224c",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&B50/300.bmp",
+      "group": "A&B50",
+      "label": 3,
+      "fold": 0,
+      "hash": "c8f22d483391582f61202a0757ab5c2a7dd9201154178a67285bf0617a9cc81e",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&B50/301.bmp",
+      "group": "A&B50",
+      "label": 3,
+      "fold": 1,
+      "hash": "cb85bd3ea16d38cbb89d6993a9a848950de7c47e3e84e52adf6fa0d71a097798",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&B50/302.bmp",
+      "group": "A&B50",
+      "label": 3,
+      "fold": 1,
+      "hash": "46caa23a8c02062b61265ed3831dcef816b1f17e4e2999b9e9e7a8d363adc741",
+      "predicted": 2
+    },
+    {
+      "path": "IR-Motor-bmp/A&B50/303.bmp",
+      "group": "A&B50",
+      "label": 3,
+      "fold": 1,
+      "hash": "ef833cf6544d692e07ccf17b22dcdddc8369b5ad2ddcff16d672c76513e692de",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&B50/304.bmp",
+      "group": "A&B50",
+      "label": 3,
+      "fold": 1,
+      "hash": "ef9988bcb1d3421dddf9afaece65d18df1b17348fc62be598497ad72f6171979",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&B50/305.bmp",
+      "group": "A&B50",
+      "label": 3,
+      "fold": 1,
+      "hash": "37e3536ab4a114ee5af0298a6c5632a0ff50af98e6387c462854710e6afedbe4",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&B50/306.bmp",
+      "group": "A&B50",
+      "label": 3,
+      "fold": 1,
+      "hash": "54c3608f5fca0475a441478781f11eb73554f8184ed658b3a69e90c4fe3290a1",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&B50/307.bmp",
+      "group": "A&B50",
+      "label": 3,
+      "fold": 1,
+      "hash": "23a97f9fc21d2a05cddb5b5af5e322df580d44dc95a845606de62cabe1726953",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&B50/308.bmp",
+      "group": "A&B50",
+      "label": 3,
+      "fold": 1,
+      "hash": "7822f3e8743e3fb4762f78d070ea21d7233d5f1c3a21f1b5cd19524aa1ca28d7",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&B50/309.bmp",
+      "group": "A&B50",
+      "label": 3,
+      "fold": 1,
+      "hash": "3da916c2ec8fa15aef0df53220c98ed2b6dfff5d73549810a04713aac01be7fe",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&B50/310.bmp",
+      "group": "A&B50",
+      "label": 3,
+      "fold": 2,
+      "hash": "cadc6b4959d49c5a0931d1e687ca126055cd0e102c9b2f59f882e37a24525560",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&B50/311.bmp",
+      "group": "A&B50",
+      "label": 3,
+      "fold": 2,
+      "hash": "519e306043bf83ec3441bf3b65abf2b25b1ade5b6d4fa029e8012ad436538a57",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&B50/312.bmp",
+      "group": "A&B50",
+      "label": 3,
+      "fold": 2,
+      "hash": "bb5515610bfbbbe51b89b93b7d5f91c0340e77c5673c339808c8bd5e666ea624",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&B50/313.bmp",
+      "group": "A&B50",
+      "label": 3,
+      "fold": 2,
+      "hash": "0c3f8288adf08bad5aab5a6a6664d4791cd1ea9a4151a4866b4a1a15035941e5",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&B50/314.bmp",
+      "group": "A&B50",
+      "label": 3,
+      "fold": 2,
+      "hash": "c83740d0e0e6cf5b7a739a4846a229f1ad26d8c3571f9055b702619b6e15ecaa",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&B50/315.bmp",
+      "group": "A&B50",
+      "label": 3,
+      "fold": 2,
+      "hash": "fb68dd59c348b1e870d2b2f879f4309d7eadafd8cf09af96ca6fdbc9b8b4ff5c",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&B50/316.bmp",
+      "group": "A&B50",
+      "label": 3,
+      "fold": 2,
+      "hash": "c376289c101e842a82c36f2f5f6341283bacdffebadcc61afe7451437b8787c8",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&B50/317.bmp",
+      "group": "A&B50",
+      "label": 3,
+      "fold": 2,
+      "hash": "350273c37314dd07a93f3ad5d43d5caa3b0b00074215934d92de25f66245592d",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&B50/318.bmp",
+      "group": "A&B50",
+      "label": 3,
+      "fold": 2,
+      "hash": "6cbc3f3d4f80835770f6dde47a19b5d63b8a443528ac89ae67f28f7de29f76e5",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&B50/319.bmp",
+      "group": "A&B50",
+      "label": 3,
+      "fold": 2,
+      "hash": "be2c332812f3ca03cd6a32924dcab417b7768934886e0245c2db29bdc42be7f6",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&B50/320.bmp",
+      "group": "A&B50",
+      "label": 3,
+      "fold": 3,
+      "hash": "4c5470c2811fd3744191ca85f0b6c410fad85dcb81f213f5bfeeac46ea1d0932",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&B50/321.bmp",
+      "group": "A&B50",
+      "label": 3,
+      "fold": 3,
+      "hash": "781621d34f33f2cad08025d3b968ec7851f84f856280df0c978a5fd287cf4c1c",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&B50/322.bmp",
+      "group": "A&B50",
+      "label": 3,
+      "fold": 3,
+      "hash": "7cfa1ba45395e5614bc38415d20959ffd0dca64dec61d72cb20453a05663ecd6",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&B50/323.bmp",
+      "group": "A&B50",
+      "label": 3,
+      "fold": 3,
+      "hash": "0a450c7b87ce3e4616496688c4328fba2bead1e545443d836f091723b76df77a",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&B50/324.bmp",
+      "group": "A&B50",
+      "label": 3,
+      "fold": 3,
+      "hash": "129a36f687b021c94c09273d4496b590905c158be35c0317e576214187e005aa",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&B50/325.bmp",
+      "group": "A&B50",
+      "label": 3,
+      "fold": 3,
+      "hash": "b774b291dc48e2e02c9e62ac7c4da5af5042d825add433c4ab0da526ee192618",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&B50/326.bmp",
+      "group": "A&B50",
+      "label": 3,
+      "fold": 3,
+      "hash": "fca922911fcbabe12e22c6b956ed83db0e85ef5accfb1807ee60c799cda446d0",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&B50/327.bmp",
+      "group": "A&B50",
+      "label": 3,
+      "fold": 3,
+      "hash": "b16f607b00d7ea5507202fe0ba4b8af313dcbf904b1f34ad05a289a77ab793f6",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&B50/328.bmp",
+      "group": "A&B50",
+      "label": 3,
+      "fold": 3,
+      "hash": "dfcc4a527f5ab2ad5c79ab5775e13f6c4bb4d4befb6ba5bc828d3dade54986f2",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B10/099.bmp",
+      "group": "A&C&B10",
+      "label": 3,
+      "fold": 0,
+      "hash": "efb54a21cd9cf7ad1e849f4e37ba8f31f0cc538457479f41995d28e0fa0e6591",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B10/100.bmp",
+      "group": "A&C&B10",
+      "label": 3,
+      "fold": 0,
+      "hash": "8c218bf495327b34dc855e3dd643fbe358c93f3649275af2ae10b4c6d4bae139",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B10/101.bmp",
+      "group": "A&C&B10",
+      "label": 3,
+      "fold": 0,
+      "hash": "123be8ceacf337f8e73c289b2f8a0ad4a6c2aed114f49284f07427a080e47abf",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B10/102.bmp",
+      "group": "A&C&B10",
+      "label": 3,
+      "fold": 0,
+      "hash": "c10d319814adf449fe3a3d7aec4654dfe067d32f633a347f2784cdb6b7e61636",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B10/103.bmp",
+      "group": "A&C&B10",
+      "label": 3,
+      "fold": 0,
+      "hash": "479915ad70fe2fbd0ba4dfd114447e82de4be9c9a23739f4ca0a9a2986b43b2b",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B10/104.bmp",
+      "group": "A&C&B10",
+      "label": 3,
+      "fold": 0,
+      "hash": "91fa58b06b11f23cb106ae00e859344ef14259f91ba816c6b888affc78330c26",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B10/106.bmp",
+      "group": "A&C&B10",
+      "label": 3,
+      "fold": 0,
+      "hash": "1e6855c3f10964188bfd2f7be3f0e46feb4c019cd8af225886b6f09abb9086fe",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B10/107.bmp",
+      "group": "A&C&B10",
+      "label": 3,
+      "fold": 0,
+      "hash": "7281a7afc5beea5410df998a75652a8981983dd2937856bbe25663847d8c73f1",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B10/108.bmp",
+      "group": "A&C&B10",
+      "label": 3,
+      "fold": 1,
+      "hash": "c81e1aa062e25f435e93fa5512d4fe6d12cba338ae61944452c508c82aa63444",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B10/109.bmp",
+      "group": "A&C&B10",
+      "label": 3,
+      "fold": 1,
+      "hash": "8fb20da38289f24926797b365a8c587faa40b117441c1a7311b5af2ae546d3f7",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B10/110.bmp",
+      "group": "A&C&B10",
+      "label": 3,
+      "fold": 1,
+      "hash": "b5bada29e58b70b02081f68eefe468e461f788854b934695d8dd7234e613e252",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B10/111.bmp",
+      "group": "A&C&B10",
+      "label": 3,
+      "fold": 1,
+      "hash": "e778242cbfd70017f35fc57ebfad4214abfd89570ed2113468795d3567652d1e",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B10/112.bmp",
+      "group": "A&C&B10",
+      "label": 3,
+      "fold": 1,
+      "hash": "386d29c32d1c35f1474cee68ba1e6eedbf897f9c5ac5c7e6f061ab6f3395669f",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B10/113.bmp",
+      "group": "A&C&B10",
+      "label": 3,
+      "fold": 1,
+      "hash": "bf69c96ea6ba58821e1572e79cd7f4ffcd4fe8bbe5045c5cfd9fff73cd9a3c87",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B10/114.bmp",
+      "group": "A&C&B10",
+      "label": 3,
+      "fold": 1,
+      "hash": "02247f4b2fd51b2a1225fc334afa6b117b1af592b8430bed79a6c2c72ffd5154",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B10/115.bmp",
+      "group": "A&C&B10",
+      "label": 3,
+      "fold": 1,
+      "hash": "551824d504edf0f0f07ed92cfa864d46fbcbc2764184d487bc75a79b03bb42d6",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B10/116.bmp",
+      "group": "A&C&B10",
+      "label": 3,
+      "fold": 2,
+      "hash": "e243434e0bccb4534668caa1f73c80f40ae9e47f4b914f15fa2a43a54ca649c4",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B10/117.bmp",
+      "group": "A&C&B10",
+      "label": 3,
+      "fold": 2,
+      "hash": "1dad462768806912939491e72a365e849aee53e9d8393b0ca16f90aa49b00caf",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B10/118.bmp",
+      "group": "A&C&B10",
+      "label": 3,
+      "fold": 2,
+      "hash": "9b0e281439d22e24d7fac4f26b7f76ab53328d27bdd7c3fea045bf52158478df",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B10/119.bmp",
+      "group": "A&C&B10",
+      "label": 3,
+      "fold": 2,
+      "hash": "21aac05adb6772bc86e06fb40650875aae876572c2f55cdfaa55ced424bd6364",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B10/120.bmp",
+      "group": "A&C&B10",
+      "label": 3,
+      "fold": 2,
+      "hash": "7134222c8479c3734f1e8d4e403b103317954c1709921dc414de6114aa3c4a59",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B10/121.bmp",
+      "group": "A&C&B10",
+      "label": 3,
+      "fold": 2,
+      "hash": "2fce2f2fbea559d3ae4ede4757bb6c0fa2de9acc8a5d806e64a3075560a8faba",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B10/122.bmp",
+      "group": "A&C&B10",
+      "label": 3,
+      "fold": 2,
+      "hash": "c6c986506b086d47a06c06ad094f4736f45d17fb1dd523c4b956b1fb0164fb2f",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B10/123.bmp",
+      "group": "A&C&B10",
+      "label": 3,
+      "fold": 2,
+      "hash": "0ea10fcbc35ce3c0f79c85f5684d0fd445abe833e12e1bbaaf4612ab6de9717d",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B10/124.bmp",
+      "group": "A&C&B10",
+      "label": 3,
+      "fold": 3,
+      "hash": "4de93221d2a8576b7a27c13ca674449772e0eb20f9b8701e64b428d0929a34fa",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B10/125.bmp",
+      "group": "A&C&B10",
+      "label": 3,
+      "fold": 3,
+      "hash": "eea97bee9b01b8132f594370924222f8af8e64bf5d072f1a94662dfb2cfe960a",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B10/126.bmp",
+      "group": "A&C&B10",
+      "label": 3,
+      "fold": 3,
+      "hash": "782a04f21597f8796478a81c60deefade818494b53a3ccaba1ee8e27b90d5d0b",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B10/127.bmp",
+      "group": "A&C&B10",
+      "label": 3,
+      "fold": 3,
+      "hash": "e28e556c2027c4cac0a37a2f1052477138aad6175cde4992758709be7654dfeb",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B10/128.bmp",
+      "group": "A&C&B10",
+      "label": 3,
+      "fold": 3,
+      "hash": "1cef83d10c6358b32904bd92632844b6bb3ee1a9eb5ac48e5bbff2dc7f4ebf97",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B10/129.bmp",
+      "group": "A&C&B10",
+      "label": 3,
+      "fold": 3,
+      "hash": "3f359384ea3b20a47528261f8529dcd377207d7b26297bd681cbaa42f5f278df",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B10/130.bmp",
+      "group": "A&C&B10",
+      "label": 3,
+      "fold": 3,
+      "hash": "66ffb9dc87d6f9045ec6b7e4bd65a065df7b5bb7267fc1686adcd4a839f65393",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B30/214.bmp",
+      "group": "A&C&B30",
+      "label": 3,
+      "fold": 0,
+      "hash": "4d258dbabe2ffc4ec63d0ca28eafc6e2d7e96827447ddbce1773635fdb9717ee",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B30/215.bmp",
+      "group": "A&C&B30",
+      "label": 3,
+      "fold": 0,
+      "hash": "df3b7d8612d564cd118d078b98377370ab45daf9fdee9f8ed6551df5cddb6cce",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B30/216.bmp",
+      "group": "A&C&B30",
+      "label": 3,
+      "fold": 0,
+      "hash": "7abca73ab730edcbb45875a4889d4bdb4e35395dc4cb1dc1c69df3af27fa2f13",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B30/217.bmp",
+      "group": "A&C&B30",
+      "label": 3,
+      "fold": 0,
+      "hash": "a981b513a75b9047d7d3eea2f9b0469e12583cd0ff261b296e731446221c5621",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B30/218.bmp",
+      "group": "A&C&B30",
+      "label": 3,
+      "fold": 0,
+      "hash": "481545cb208456eb943ef90416c6a7c026fd6b6c7d481c61e2506dcf2c76e239",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B30/219.bmp",
+      "group": "A&C&B30",
+      "label": 3,
+      "fold": 0,
+      "hash": "ed95cb87800a40ba96ae72dd1b838fb5f58d977c835d0f8395886ea872c0957c",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B30/220.bmp",
+      "group": "A&C&B30",
+      "label": 3,
+      "fold": 0,
+      "hash": "44d63ec1343a45e3a57ef6e1eec7901d6c413fe4f10c0193fa9a1f856e5a5479",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B30/221.bmp",
+      "group": "A&C&B30",
+      "label": 3,
+      "fold": 0,
+      "hash": "e8099ac281d428896bce3813e635f0e8981c4c034885d7544f5b333fbfd5346c",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B30/222.bmp",
+      "group": "A&C&B30",
+      "label": 3,
+      "fold": 0,
+      "hash": "bf8a29ede5bd8595ef244d15e138ae1799530fc582e915c13d77c0012d00f61c",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B30/223.bmp",
+      "group": "A&C&B30",
+      "label": 3,
+      "fold": 0,
+      "hash": "9e0c7e9a93e0eb1425193dc9ec0ffc9e0261f66880aa1646948ef8eb7d18bce5",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B30/224.bmp",
+      "group": "A&C&B30",
+      "label": 3,
+      "fold": 0,
+      "hash": "6e63558539b91567ead61b118eca605a13f5ecdcae7993df2fc74c6728effec2",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B30/225.bmp",
+      "group": "A&C&B30",
+      "label": 3,
+      "fold": 1,
+      "hash": "5092396118c2d45cf5ac71663a7810e02e837bfd235f814b0140981f8d9ad330",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B30/226.bmp",
+      "group": "A&C&B30",
+      "label": 3,
+      "fold": 1,
+      "hash": "d74ba767e44a4dcec6c67db55658ed62ed6d39176ef704772c325e853f19a72a",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B30/227.bmp",
+      "group": "A&C&B30",
+      "label": 3,
+      "fold": 1,
+      "hash": "c14d6972db14f9a4bc21a37584c7a6314fb2379661da211eeb3ed137f0e8efc1",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B30/228.bmp",
+      "group": "A&C&B30",
+      "label": 3,
+      "fold": 1,
+      "hash": "8a814e231959284f20a59d8509b6613bb6b2ac151ad42d177a8f6df3af5e714e",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B30/229.bmp",
+      "group": "A&C&B30",
+      "label": 3,
+      "fold": 1,
+      "hash": "fb12bc643afee51466bd604e2ecd1346224531a23ad3454b29307cfbc1bc1074",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B30/230.bmp",
+      "group": "A&C&B30",
+      "label": 3,
+      "fold": 1,
+      "hash": "63608569ee2d364f60185f3cdb5cc016c500c3861a89e2a9789fbd5ace025385",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B30/231.bmp",
+      "group": "A&C&B30",
+      "label": 3,
+      "fold": 1,
+      "hash": "a500dbf06d61677c09366a0a99b8fa6984bbee1cb4ffa52aac591b853df82d51",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B30/232.bmp",
+      "group": "A&C&B30",
+      "label": 3,
+      "fold": 1,
+      "hash": "9c77902e4daacab6b2758ed9d673f9f334eed3f07cfe0c824394c7bdc77a3061",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B30/233.bmp",
+      "group": "A&C&B30",
+      "label": 3,
+      "fold": 1,
+      "hash": "e64b92f134581e2e076f3f1b32b5f8955aedccc1ca114e4c1328c3e7d2a02e1b",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B30/234.bmp",
+      "group": "A&C&B30",
+      "label": 3,
+      "fold": 1,
+      "hash": "bbf735424683223c30f849fbc83e3b539410d44b05a20eb61accebbf52037834",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B30/235.bmp",
+      "group": "A&C&B30",
+      "label": 3,
+      "fold": 2,
+      "hash": "cce9bb98fdd45563578d4dc3553be2c2a80197d2ee89da9526f0ecd456e41377",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B30/236.bmp",
+      "group": "A&C&B30",
+      "label": 3,
+      "fold": 2,
+      "hash": "c775846e48931209cc15378ef814a45811ae4f5fe19436983dbf36651c474af2",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B30/237.bmp",
+      "group": "A&C&B30",
+      "label": 3,
+      "fold": 2,
+      "hash": "fdcc9cac6929830cf161e7b57ba1501a835ef1bfd8981f78a73aeafafbbe8bb8",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B30/238.bmp",
+      "group": "A&C&B30",
+      "label": 3,
+      "fold": 2,
+      "hash": "dc193fda9339c0352b8e15e2bb3795d87486f27e5262395e7bc634aefa3a1237",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B30/239.bmp",
+      "group": "A&C&B30",
+      "label": 3,
+      "fold": 2,
+      "hash": "a076ce940a36c26168423a30e76cdbd1cf52784d52a219b96b5109c45edfaab6",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B30/240.bmp",
+      "group": "A&C&B30",
+      "label": 3,
+      "fold": 2,
+      "hash": "ce7f0b9960c85e297e5d470ceb5801c4fd64b076eada5953448ad14e135c0705",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B30/241.bmp",
+      "group": "A&C&B30",
+      "label": 3,
+      "fold": 2,
+      "hash": "899c90227517cbb6f39cb24e4ef9bdb2729b6612a3f41718e489db3f72bacf12",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B30/242.bmp",
+      "group": "A&C&B30",
+      "label": 3,
+      "fold": 2,
+      "hash": "bdf574361c019e4a95e6c2a89345b2ca70c13b7a88fb0691abd5ddc813f9f667",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B30/243.bmp",
+      "group": "A&C&B30",
+      "label": 3,
+      "fold": 2,
+      "hash": "5156aa27c545f798f8a871ee32c32fb07a9b42d5c5124d901b598da090afbd23",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B30/244.bmp",
+      "group": "A&C&B30",
+      "label": 3,
+      "fold": 2,
+      "hash": "056773f583ce0a99c0a85876ededafc5826acc3371505182cac546381b1efa15",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B30/245.bmp",
+      "group": "A&C&B30",
+      "label": 3,
+      "fold": 2,
+      "hash": "0100990551615b73b95d5141e80b08820e9eb0bb800db1b7f07c9e2ca41f28b7",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B30/246.bmp",
+      "group": "A&C&B30",
+      "label": 3,
+      "fold": 3,
+      "hash": "430e9d1fd533c996d6b6437aa5c116e301a604c1e772516768c4428f191c0eaa",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B30/247.bmp",
+      "group": "A&C&B30",
+      "label": 3,
+      "fold": 3,
+      "hash": "b3398d5bf925cb90549c20d28497b7ed62944250ee9ba2258ced272e7b3655c3",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B30/248.bmp",
+      "group": "A&C&B30",
+      "label": 3,
+      "fold": 3,
+      "hash": "9705ee09ec4a03f97e1d1e12b65b80cb461206ce2c21fc4495c2d64fcddbabb8",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B30/249.bmp",
+      "group": "A&C&B30",
+      "label": 3,
+      "fold": 3,
+      "hash": "12c0c2fdb251ae8f2e718222e499ad94b12260226d7b4b6326b31db28263f591",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B30/250.bmp",
+      "group": "A&C&B30",
+      "label": 3,
+      "fold": 3,
+      "hash": "c6b61bbd50f5bba8ac4dbd23c2c4c9b51cbabd3b905b3e6d70f0e9dd0767100a",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B30/251.bmp",
+      "group": "A&C&B30",
+      "label": 3,
+      "fold": 3,
+      "hash": "b1119ae7a211f88799b676c3571e2e07d3966619c7f2c9f1d71c9a4b6dedca5a",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B30/252.bmp",
+      "group": "A&C&B30",
+      "label": 3,
+      "fold": 3,
+      "hash": "1abe3bf44f49981b5c9038064e243eaaa8cf80e59d64c4db1b526f9751efac2d",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B30/253.bmp",
+      "group": "A&C&B30",
+      "label": 3,
+      "fold": 3,
+      "hash": "c167d74d4421b66eba87fb072185ac3bdfca2d25fb829af5c24f4b8db180db95",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B30/254.bmp",
+      "group": "A&C&B30",
+      "label": 3,
+      "fold": 3,
+      "hash": "f7b59d97a8fba3793f9b055bbec3376302f028e46f487466de0aa28687fa1f96",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C&B30/255.bmp",
+      "group": "A&C&B30",
+      "label": 3,
+      "fold": 3,
+      "hash": "5b1aacc0cea30692ef4ec61774bf7ef01207e219a885cc26265ffca308262de3",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C10/066.bmp",
+      "group": "A&C10",
+      "label": 3,
+      "fold": 0,
+      "hash": "7b886f971eb7f5dae719f58ea72f58735f68bfd42ba387b91e3aa1b82f3a852b",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C10/067.bmp",
+      "group": "A&C10",
+      "label": 3,
+      "fold": 0,
+      "hash": "2dedaa8f5abfbb6b8f9deee9c6a4599c7ffd9ffd2c3371b09cc1bf6f9c0d2251",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C10/068.bmp",
+      "group": "A&C10",
+      "label": 3,
+      "fold": 0,
+      "hash": "0c79c23e0b449b00cfc8c77e3655bc6c23df1bbd74c8265fc03242d118104238",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C10/069.bmp",
+      "group": "A&C10",
+      "label": 3,
+      "fold": 0,
+      "hash": "2958c61e74e35037059882aaeb2b9f46ba04e39a4118b7c3c2324767802ef40c",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C10/070.bmp",
+      "group": "A&C10",
+      "label": 3,
+      "fold": 0,
+      "hash": "09570a729134e5c40b18b0b5d0e8a38eaa013c7485b0aac77d81206c2234e6b3",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C10/071.bmp",
+      "group": "A&C10",
+      "label": 3,
+      "fold": 0,
+      "hash": "05736da0e2dc3a27a8490f06ea0a8944cd3d28b90ecb6663c1cc7fbccadb6d10",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C10/072.bmp",
+      "group": "A&C10",
+      "label": 3,
+      "fold": 0,
+      "hash": "ef8fc7dc35da5b83b0376b43dfddf91ecc668cf8053a78afe872390ec34d9487",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C10/073.bmp",
+      "group": "A&C10",
+      "label": 3,
+      "fold": 0,
+      "hash": "881130e40e8b57b0d72659d6436bf878721c56789e483370f6e8c1e098489e0c",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C10/074.bmp",
+      "group": "A&C10",
+      "label": 3,
+      "fold": 1,
+      "hash": "7170bd9803cb2d39874df5671df91193656896ea40b3c405fbd739d63696b334",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C10/075.bmp",
+      "group": "A&C10",
+      "label": 3,
+      "fold": 1,
+      "hash": "8336f5eb4574936523002498a30a7d0c68d8389b36c9379915ae134bb2c47b66",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C10/076.bmp",
+      "group": "A&C10",
+      "label": 3,
+      "fold": 1,
+      "hash": "7dbe99793f6a8b649aba0803a98a69b78d61bc9bff5ba2455c285975270aa39c",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C10/077.bmp",
+      "group": "A&C10",
+      "label": 3,
+      "fold": 1,
+      "hash": "a1ca73520a5c0651eb902f8e357dae16d2d5f6e050ca1ed674ebd5ee4986fad3",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C10/078.bmp",
+      "group": "A&C10",
+      "label": 3,
+      "fold": 1,
+      "hash": "285366fb90afb928696086240dfc97e497ebc1e75bdb99e2ea325bfdb0431972",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C10/079.bmp",
+      "group": "A&C10",
+      "label": 3,
+      "fold": 1,
+      "hash": "5071cb4cf62d7aa5ff07ca5597ca1808b18f4c33e196f3b7370dc6739d3a54e1",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C10/080.bmp",
+      "group": "A&C10",
+      "label": 3,
+      "fold": 1,
+      "hash": "4cdfe3113e51784eb3d91d88030ef46596cd0a5060b01949ad39ebbbaea92e3a",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C10/081.bmp",
+      "group": "A&C10",
+      "label": 3,
+      "fold": 1,
+      "hash": "3895ce98bb85957c51e0c4fcaa89e8c60f10b1591e3cfc450f841e8def3a449d",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C10/082.bmp",
+      "group": "A&C10",
+      "label": 3,
+      "fold": 2,
+      "hash": "fe464739deacfbfc0ea635ca2efe7e0655dacd33134cb9dc1c4d4c85d26979b3",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C10/083.bmp",
+      "group": "A&C10",
+      "label": 3,
+      "fold": 2,
+      "hash": "23bbb9a506f20dd9b9a9d672ffee7b46ed2ca1974cfb76c264f5a1f98fefe2ee",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C10/084.bmp",
+      "group": "A&C10",
+      "label": 3,
+      "fold": 2,
+      "hash": "37cdad139f2f7b93f8ced636bd77d96330f1db5ce8f77a7827d9d21e1798425b",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C10/085.bmp",
+      "group": "A&C10",
+      "label": 3,
+      "fold": 2,
+      "hash": "73c283279d2169fad2f9da635b28c2756ac51ea39ecb7e68fdcab910348fc274",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C10/086.bmp",
+      "group": "A&C10",
+      "label": 3,
+      "fold": 2,
+      "hash": "aa56ffdc0049918de15ff2847f8b79b8aab6e666af9394e4d51fd608200d46b5",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C10/087.bmp",
+      "group": "A&C10",
+      "label": 3,
+      "fold": 2,
+      "hash": "098d5baefbf0e8dc8f1b64a93409b2516a693786f3382aa2b67620904a0c004d",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C10/088.bmp",
+      "group": "A&C10",
+      "label": 3,
+      "fold": 2,
+      "hash": "7f0bc5deab8c1825986fcfda777ab553f01f48410051cf96bbeadef40b0d3328",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C10/089.bmp",
+      "group": "A&C10",
+      "label": 3,
+      "fold": 2,
+      "hash": "6be3cdc400defbdff82510f93403c7e4715d1547db24237bec084e30577d5afd",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C10/090.bmp",
+      "group": "A&C10",
+      "label": 3,
+      "fold": 3,
+      "hash": "620bc069c045d8c990431617bf53c05d8cb08899dfadeedcc4d84815ea5d942f",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C10/091.bmp",
+      "group": "A&C10",
+      "label": 3,
+      "fold": 3,
+      "hash": "6097dc74cc161cbb331800fea7d7a960008ea4acf1d84d9ae7f19298140ddf5b",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C10/092.bmp",
+      "group": "A&C10",
+      "label": 3,
+      "fold": 3,
+      "hash": "f6e0fa15605f406d131fd46221dc6900a7958373991cc3cf7aa5b7a90360bda3",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C10/093.bmp",
+      "group": "A&C10",
+      "label": 3,
+      "fold": 3,
+      "hash": "b9821270b8c5a7aa8b1db7f8ee7639ab0dc7ab54583853b5c5e39d9619982447",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C10/094.bmp",
+      "group": "A&C10",
+      "label": 3,
+      "fold": 3,
+      "hash": "46867bc5208a727fe8f1f396166f016bea32927705dd318236d7424fe1f81dd2",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C10/095.bmp",
+      "group": "A&C10",
+      "label": 3,
+      "fold": 3,
+      "hash": "2f1a9394ae7709afe0ed75e8971a984e561a8f6846b7ab83d4192d79025eba42",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C10/096.bmp",
+      "group": "A&C10",
+      "label": 3,
+      "fold": 3,
+      "hash": "188fac26ca48c9f988f4765ebca932af5de6862eb08e84b3f5f1740282b6bb18",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C30/173.bmp",
+      "group": "A&C30",
+      "label": 3,
+      "fold": 0,
+      "hash": "5c24d184060706e0c6d33c9a773dcb35847b339cbfb2c693b72b4689f6770f75",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C30/174.bmp",
+      "group": "A&C30",
+      "label": 3,
+      "fold": 0,
+      "hash": "4a5e5de6160a69514ab4b4917bd6806b42f5136b91b8af45cb1c7983ebd3cd4c",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C30/175.bmp",
+      "group": "A&C30",
+      "label": 3,
+      "fold": 0,
+      "hash": "02b91696e0434cc19145b6ec2471520eb1d7519652a607624d1c891304efe6b3",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C30/176.bmp",
+      "group": "A&C30",
+      "label": 3,
+      "fold": 0,
+      "hash": "893e1a551fe8da998bff4ce7a84047b4a6e2fb762d80eb6b8ba8ce1b094ef75a",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C30/177.bmp",
+      "group": "A&C30",
+      "label": 3,
+      "fold": 0,
+      "hash": "8a2b360bd82b4da9e9ca23be90d92d864ad58090d3bb8ae25f338f7371f9ddc3",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C30/178.bmp",
+      "group": "A&C30",
+      "label": 3,
+      "fold": 0,
+      "hash": "6dbd9f136bd06257b903aae6f298d951128d4a7c94b981698d66390f1d396228",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C30/179.bmp",
+      "group": "A&C30",
+      "label": 3,
+      "fold": 0,
+      "hash": "2c615212d4b7e862fb797d2e964a1e85e2e8c4398d89b77053af2745fbd43086",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C30/180.bmp",
+      "group": "A&C30",
+      "label": 3,
+      "fold": 0,
+      "hash": "6ff0bf9dafa6281f43f78bd0728f7bf2f6f2a82f7c1cbb9dc30c9230f11abe78",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C30/181.bmp",
+      "group": "A&C30",
+      "label": 3,
+      "fold": 0,
+      "hash": "be06537d3d735a35d747dc0ba6412c29b8bf26a8008f367a0b07c250f434e605",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C30/182.bmp",
+      "group": "A&C30",
+      "label": 3,
+      "fold": 0,
+      "hash": "a90d28e40d33810e059dba7c614dcce0460e78b3bdfdb28464e8b93d17d60ff5",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C30/183.bmp",
+      "group": "A&C30",
+      "label": 3,
+      "fold": 1,
+      "hash": "b58d577edb3f8a871debece583769faa41e35676c0778a0a51b1a2789ce70d6b",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C30/184.bmp",
+      "group": "A&C30",
+      "label": 3,
+      "fold": 1,
+      "hash": "40fc891c3799200c34729f168688f17ceedc9dce9649ae861b9bc2cc8de2b9d0",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C30/185.bmp",
+      "group": "A&C30",
+      "label": 3,
+      "fold": 1,
+      "hash": "fc0a2cf81fb3ea649a1b0e2d592686659a88dc7445fb536441459014db68ca59",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C30/186.bmp",
+      "group": "A&C30",
+      "label": 3,
+      "fold": 1,
+      "hash": "d5ba78094437e0638e341e59b4ea6567c5b7977f72534b6bd3f60566e6e41632",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C30/187.bmp",
+      "group": "A&C30",
+      "label": 3,
+      "fold": 1,
+      "hash": "a7de04ec7b3937e146a1f886d72ae7983ff33a5c410e5ae4ec73899e87fae6fd",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C30/188.bmp",
+      "group": "A&C30",
+      "label": 3,
+      "fold": 1,
+      "hash": "e94d914968bb859c7858a6f0ca506c682606bdaae79b0861229ac764fc072475",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C30/189.bmp",
+      "group": "A&C30",
+      "label": 3,
+      "fold": 1,
+      "hash": "45d4648bf0e5b9079a273bb0d5a9c67f308fdfbc337d481f95329a177e7c5b8e",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C30/190.bmp",
+      "group": "A&C30",
+      "label": 3,
+      "fold": 1,
+      "hash": "77d66a694766a5c988fd177da95981ac698c9f61d14f06137b8120b274aab314",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C30/191.bmp",
+      "group": "A&C30",
+      "label": 3,
+      "fold": 1,
+      "hash": "762d7523ffa19c299430ec23c069f0cbefdc2b11d340589fa2ab14bb273b0252",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C30/192.bmp",
+      "group": "A&C30",
+      "label": 3,
+      "fold": 2,
+      "hash": "2c90f955137ab4d13ac722b0ce97f04a0847803080a73f2442558fa884864b5c",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C30/193.bmp",
+      "group": "A&C30",
+      "label": 3,
+      "fold": 2,
+      "hash": "949087f1fbbc7ad76a8d1aaccdf4a518a1070a7416854491193deabff82443ba",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C30/194.bmp",
+      "group": "A&C30",
+      "label": 3,
+      "fold": 2,
+      "hash": "1d3ced348a13dc0aeca2126dfcb67cbd591477be1dc3bd15dbaf109299ba3f15",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C30/195.bmp",
+      "group": "A&C30",
+      "label": 3,
+      "fold": 2,
+      "hash": "648c5ba91863819b4eadf32c0cd93ed0bc73e2b48a7582984d991a03af152652",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C30/196.bmp",
+      "group": "A&C30",
+      "label": 3,
+      "fold": 2,
+      "hash": "7abc742277c51470ecee570b8daa0c3f46c1271e92b9150e41cefe60aa18dd3d",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C30/197.bmp",
+      "group": "A&C30",
+      "label": 3,
+      "fold": 2,
+      "hash": "80f350b1af6bbc2f236b3989b373fba20b29f58107f9f922f8b6f8165fb2a705",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C30/198.bmp",
+      "group": "A&C30",
+      "label": 3,
+      "fold": 2,
+      "hash": "2be525c3fcc9bf1cf9377c1bb4bafe51c12517293356ff64eeb4a4a81c98929c",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C30/199.bmp",
+      "group": "A&C30",
+      "label": 3,
+      "fold": 2,
+      "hash": "0702f57cef442b962e2b373b1cceb363086b824deb7728d4df87abe9fc893487",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C30/200.bmp",
+      "group": "A&C30",
+      "label": 3,
+      "fold": 2,
+      "hash": "b895448f24486ac531cfdd4c808501ec345b952ab0d999e9143a9331b135ca14",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C30/201.bmp",
+      "group": "A&C30",
+      "label": 3,
+      "fold": 2,
+      "hash": "7dbbe8f8321b988744d4aca2c51335bd64520720137ff0c89f4a9eb20376a0a2",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A&C30/202.bmp",
+      "group": "A&C30",
+      "label": 3,
+      "fold": 3,
+      "hash": "66245781877fa7a20f65f760a7d4795e0e054f88862f5af54edef0398d30085b",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C30/203.bmp",
+      "group": "A&C30",
+      "label": 3,
+      "fold": 3,
+      "hash": "07e666dfc797120b51ffc213e38884e6c3494022798190f088ed67e9ed5ed7ad",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C30/204.bmp",
+      "group": "A&C30",
+      "label": 3,
+      "fold": 3,
+      "hash": "1804a7c26f6ff1a6b7b0abb495d1400b909238541c7c74fb4a5e252a85dd1c4f",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C30/205.bmp",
+      "group": "A&C30",
+      "label": 3,
+      "fold": 3,
+      "hash": "a77e94e41b47a73de662078c93d02561be25bb339ecc76ce56bc5c8fa9be132f",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C30/206.bmp",
+      "group": "A&C30",
+      "label": 3,
+      "fold": 3,
+      "hash": "5dda5c0c530d67731343b98e7fa46e017aed305965f5a91e065754f0b2712bc9",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C30/207.bmp",
+      "group": "A&C30",
+      "label": 3,
+      "fold": 3,
+      "hash": "3af8d77abe046324be37dd57fb76db9b781ec18058ad4d464663d638b20f9bce",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C30/208.bmp",
+      "group": "A&C30",
+      "label": 3,
+      "fold": 3,
+      "hash": "2d743a64a83c9ddce0971caee34ff0de2072271059bffcc6c3964acaf94580aa",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C30/209.bmp",
+      "group": "A&C30",
+      "label": 3,
+      "fold": 3,
+      "hash": "afec4d31e8c8bc9ae5ad8d582a7abe0098d7c878899e5694f26a2750979c6c62",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A&C30/210.bmp",
+      "group": "A&C30",
+      "label": 3,
+      "fold": 3,
+      "hash": "985e09f07d98f88a037b6b277a67f68aafab7000adaecb11a049e6f84ef403e3",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A10/032.bmp",
+      "group": "A10",
+      "label": 3,
+      "fold": 0,
+      "hash": "bcba39cef533b7dd1e615c440f0118700ce1e04b43f31e089a5e51acd4efc301",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A10/033.bmp",
+      "group": "A10",
+      "label": 3,
+      "fold": 0,
+      "hash": "0d3e0d84367dd765584ff8dfe3915fbcec158a2e704fa14c6efabc69712f9e7c",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A10/034.bmp",
+      "group": "A10",
+      "label": 3,
+      "fold": 0,
+      "hash": "20bfecaf8621018e1e0f541a6008ef2d08cbf689f6b42c49ce53a34bb55e6408",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A10/035.bmp",
+      "group": "A10",
+      "label": 3,
+      "fold": 0,
+      "hash": "dc651e558f9940b212b6e190dc70f227b70ee1801a4b596fa90d74775fe7ee28",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A10/036.bmp",
+      "group": "A10",
+      "label": 3,
+      "fold": 0,
+      "hash": "9bc38d7842ecb71c8d1b830ef2d5e83d7765c67610f60d17d942fca83f7514d5",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A10/037.bmp",
+      "group": "A10",
+      "label": 3,
+      "fold": 0,
+      "hash": "8c2f48a7ef8fc936cacec63db6887e3dd4b5f2678be25f142bea45aa21ea1fb5",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A10/038.bmp",
+      "group": "A10",
+      "label": 3,
+      "fold": 0,
+      "hash": "cf96789c26bf37de4b4651fd211a7e78a39cb2d7b13bd14fd068bfc7962febce",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A10/039.bmp",
+      "group": "A10",
+      "label": 3,
+      "fold": 0,
+      "hash": "7a9551d5874070ffcc6e9d4ed7b4894c21cfa201d6386104a8fc178da774cc57",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A10/040.bmp",
+      "group": "A10",
+      "label": 3,
+      "fold": 0,
+      "hash": "e6d2d3e5f31652e67d737052ca189e1e30850c4691f1c979827cc64a8ffd2210",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A10/041.bmp",
+      "group": "A10",
+      "label": 3,
+      "fold": 1,
+      "hash": "6cdf4a922767e73b24a711869f475c212090c2d2d6958429a51dd41ec924a7d6",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A10/042.bmp",
+      "group": "A10",
+      "label": 3,
+      "fold": 1,
+      "hash": "83331259452edcf94f6880d6a15281c86e8e81ba501f3e5f86d9ce84d40e5fef",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A10/043.bmp",
+      "group": "A10",
+      "label": 3,
+      "fold": 1,
+      "hash": "03ab3a1dda32439dec14dc48f7eca1419dc5b1558d9fb6e19a2ef63ce1969b8f",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A10/044.bmp",
+      "group": "A10",
+      "label": 3,
+      "fold": 1,
+      "hash": "bcb65a5f3551db1b487b330442039e9c36a59457c5c75280e011ef50299b6125",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A10/045.bmp",
+      "group": "A10",
+      "label": 3,
+      "fold": 1,
+      "hash": "7aa68d26588d9fa8f1dfc4d7870fe91bbb276b4d493d42c292dad37186ef55fd",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A10/046.bmp",
+      "group": "A10",
+      "label": 3,
+      "fold": 1,
+      "hash": "a80d48c0f5a766fa4e5aeb452fed00d8ca8f9e048a5241baf75e9799c4886bfb",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A10/047.bmp",
+      "group": "A10",
+      "label": 3,
+      "fold": 1,
+      "hash": "977a303984db94514d417b273cc30813c3c5afc5074e289656515a82711e8f86",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A10/048.bmp",
+      "group": "A10",
+      "label": 3,
+      "fold": 1,
+      "hash": "7bfbd009b4fbb59f52ea7ae1d62729e26d35c78505d961e0661ab623b2cad31c",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A10/049.bmp",
+      "group": "A10",
+      "label": 3,
+      "fold": 2,
+      "hash": "821484a069f97dec740e8dfa514832c480d645193787d6d029fc1a22322e39df",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A10/050.bmp",
+      "group": "A10",
+      "label": 3,
+      "fold": 2,
+      "hash": "77fc26e8e6d363c84a30e83884dd958cb6d85aa2967d463c2d78105f8df377aa",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A10/051.bmp",
+      "group": "A10",
+      "label": 3,
+      "fold": 2,
+      "hash": "24837bcf240c3e1409def5c2b92e8c612d459eef244ec764217bf338bdb3891b",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A10/052.bmp",
+      "group": "A10",
+      "label": 3,
+      "fold": 2,
+      "hash": "388580790d9206cff01d997ed5f93ad4ee049baa7a803c39dd4d38f598ef8255",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A10/053.bmp",
+      "group": "A10",
+      "label": 3,
+      "fold": 2,
+      "hash": "b693098a013ccbc829e4e069210e5937fbef5b2e55e607f38c180af97e533a9e",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A10/054.bmp",
+      "group": "A10",
+      "label": 3,
+      "fold": 2,
+      "hash": "77d841485dacac07b509786413aeeb3c32a2a302900cbf3c81378a0fdcb71284",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A10/055.bmp",
+      "group": "A10",
+      "label": 3,
+      "fold": 2,
+      "hash": "c78391477d456620a08e0a62da44317e475322ee4e8e4e418258e7e1283344cf",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A10/056.bmp",
+      "group": "A10",
+      "label": 3,
+      "fold": 2,
+      "hash": "0ec9aa67ec6bc8ecf8c0936cfd594a8ff90871c65482c24fa1d6e9e5402922e8",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A10/057.bmp",
+      "group": "A10",
+      "label": 3,
+      "fold": 2,
+      "hash": "3472e7a7b0d89620286bf47bdf01c9f69ecf8eec40098ad5282bd50e4322708a",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A10/058.bmp",
+      "group": "A10",
+      "label": 3,
+      "fold": 3,
+      "hash": "64e5dd511b1d66f64c961aac0fc5245dc67e7406f1dcd83295a036b987ede3f7",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A10/059.bmp",
+      "group": "A10",
+      "label": 3,
+      "fold": 3,
+      "hash": "7454a8b50a6b6b8795a5d8fe22f596214de7737a2a9ec261e3ac58159720e4c4",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A10/060.bmp",
+      "group": "A10",
+      "label": 3,
+      "fold": 3,
+      "hash": "9c351b8fa4a83833a94c2677922ae10c381eca518f041c2c36f1343447f1a568",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A10/061.bmp",
+      "group": "A10",
+      "label": 3,
+      "fold": 3,
+      "hash": "0580992f63dbc3675628ffa97e0d588ec07ca6147398efa257bfa46db6845e39",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A10/062.bmp",
+      "group": "A10",
+      "label": 3,
+      "fold": 3,
+      "hash": "4dd0086775d4dc75a00c59699ed056220ad51388c890c3f39ddc526d1f11cdfc",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A10/063.bmp",
+      "group": "A10",
+      "label": 3,
+      "fold": 3,
+      "hash": "07a8c9794f5f541b6218e52fc935f3ea3ff6cdf0b2042f122dd296cb789c9e66",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A10/064.bmp",
+      "group": "A10",
+      "label": 3,
+      "fold": 3,
+      "hash": "8eac9ff2fecd9df0addb44fb737454e2c9cbd3a31acca998b669798b676c3fad",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A10/065.bmp",
+      "group": "A10",
+      "label": 3,
+      "fold": 3,
+      "hash": "3510b6f7967fbc19f37e275f3f80c9ed3e9a695e4f8ad984913009faedd89831",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A30/133.bmp",
+      "group": "A30",
+      "label": 3,
+      "fold": 0,
+      "hash": "b556e664b968689a661dbc57a80058f1d579ca683669fd8f16793a01c98b6137",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A30/134.bmp",
+      "group": "A30",
+      "label": 3,
+      "fold": 0,
+      "hash": "e2071478faeffe0e973bc909df8b569c33e9210b87721177e074c330298ed410",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A30/135.bmp",
+      "group": "A30",
+      "label": 3,
+      "fold": 0,
+      "hash": "e51a3cb62713587c7110563e5de79e382b1b1ae07bf57193f2650691b17e46eb",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A30/136.bmp",
+      "group": "A30",
+      "label": 3,
+      "fold": 0,
+      "hash": "93054ebe2d75772a4523b3d1d73ed5bec64141911d8516b746fc06cdfb852304",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A30/137.bmp",
+      "group": "A30",
+      "label": 3,
+      "fold": 0,
+      "hash": "e46577d456d2339c9274c92fa42f882d3e522ad8ec5b95d0df888f3d36fceb38",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A30/138.bmp",
+      "group": "A30",
+      "label": 3,
+      "fold": 0,
+      "hash": "3afbb4359302c29747f8185c15883ed27d3b62670e9d02509c4686024922e45e",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A30/139.bmp",
+      "group": "A30",
+      "label": 3,
+      "fold": 0,
+      "hash": "dea474e004f26750aebcefae18756f0e6e13616e76463a28c92e4c13ac3d5c6e",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A30/140.bmp",
+      "group": "A30",
+      "label": 3,
+      "fold": 0,
+      "hash": "27d198783973c33ed7fdfe8cfb37025bae72b612e8bb80d4e428345c49ca30df",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A30/141.bmp",
+      "group": "A30",
+      "label": 3,
+      "fold": 0,
+      "hash": "b095aed0b2127e7a2324459d4dd2364f2558bd83ec89ef30961a5f793deaf554",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A30/142.bmp",
+      "group": "A30",
+      "label": 3,
+      "fold": 0,
+      "hash": "72564eeb92474357676988075e4f451783cc963761ff70486ccbba60ad1920e5",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A30/143.bmp",
+      "group": "A30",
+      "label": 3,
+      "fold": 1,
+      "hash": "75736533d7259a6fd9c7ef22f0e7a6263139a8b041b14f374cd678c703649d60",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A30/144.bmp",
+      "group": "A30",
+      "label": 3,
+      "fold": 1,
+      "hash": "33aea86d26c0f82a973ada402f5f143e9f7a76d6e838fa46c84c82e14069bb47",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A30/145.bmp",
+      "group": "A30",
+      "label": 3,
+      "fold": 1,
+      "hash": "fe3e027f28febeac831137aee610569b4d8ed554f33c59f24f503a735937c400",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A30/146.bmp",
+      "group": "A30",
+      "label": 3,
+      "fold": 1,
+      "hash": "24f0a7e204c70331b12696d017feb957e55435f67dc1afba164b505b561667dc",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A30/147.bmp",
+      "group": "A30",
+      "label": 3,
+      "fold": 1,
+      "hash": "4084785f8718d4371ae69e3536fca39ec32836a7b4ae5832ee14b8eef9846cbf",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A30/148.bmp",
+      "group": "A30",
+      "label": 3,
+      "fold": 1,
+      "hash": "c8dcfac871ff9dfbbefcccfe1f0448743334c4796f22da743bc6a7e76cd28062",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A30/149.bmp",
+      "group": "A30",
+      "label": 3,
+      "fold": 1,
+      "hash": "87a6b89bfb0123b48cbe4efa8feb6032ec3690bcd2ab6122a868960b0d75c433",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A30/150.bmp",
+      "group": "A30",
+      "label": 3,
+      "fold": 1,
+      "hash": "f3021f96fc31dae8d7760be8b776fd88d76ae43315a1773a58ca8e11f5f856b2",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A30/151.bmp",
+      "group": "A30",
+      "label": 3,
+      "fold": 1,
+      "hash": "bee9e0c0eb0a70900ab7a14c1c910c1f8751d6453fc057563c9e0616f6395ec6",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A30/152.bmp",
+      "group": "A30",
+      "label": 3,
+      "fold": 2,
+      "hash": "5b8b47e2ad6911f0436a3e4aef4b6f1d36d98d9984ccebd5d3edfaddd65fc518",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A30/153.bmp",
+      "group": "A30",
+      "label": 3,
+      "fold": 2,
+      "hash": "5b8b47e2ad6911f0436a3e4aef4b6f1d36d98d9984ccebd5d3edfaddd65fc518",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A30/154.bmp",
+      "group": "A30",
+      "label": 3,
+      "fold": 2,
+      "hash": "76648274e0e94a86faeb0be9a51dd37bfc4d44964224a74157f723c007a67f50",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A30/155.bmp",
+      "group": "A30",
+      "label": 3,
+      "fold": 2,
+      "hash": "b67c5e76fd1ec517d4a01cb284c4105c757b554bc89cada71ae577af684c0e5e",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A30/156.bmp",
+      "group": "A30",
+      "label": 3,
+      "fold": 2,
+      "hash": "28b5d163fa5b7856caabf54014d1c3c7bf187205a1ec6945da93714465be72a3",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A30/157.bmp",
+      "group": "A30",
+      "label": 3,
+      "fold": 2,
+      "hash": "1cb36b44e11858702336f3d0437b74fb502394d00f22c5e930e6054a15261bc5",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A30/158.bmp",
+      "group": "A30",
+      "label": 3,
+      "fold": 2,
+      "hash": "50d777ef79773fcf326b33407ac818ebe2ba9af6c3bb6b9c087fb6d14a1a0f32",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A30/159.bmp",
+      "group": "A30",
+      "label": 3,
+      "fold": 2,
+      "hash": "40c47e5ce3c69906078ef29b0e4cfb549ae7729dcb835e1dcab5cd7c9f57d692",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A30/160.bmp",
+      "group": "A30",
+      "label": 3,
+      "fold": 2,
+      "hash": "8af9ea587b9ac52d20d3be5a77ccf59a39cb35b742d4c20701e77abecdfd746d",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A30/161.bmp",
+      "group": "A30",
+      "label": 3,
+      "fold": 3,
+      "hash": "039addcf1436e6e8bc24f1956ad69ded69ccb9f02f0cee2d76c888cb8204cfc8",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A30/162.bmp",
+      "group": "A30",
+      "label": 3,
+      "fold": 3,
+      "hash": "1a4dd114162f89dc953cdb56d60ef1c8e77590e85e965dc586cd1e70a60e4886",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A30/163.bmp",
+      "group": "A30",
+      "label": 3,
+      "fold": 3,
+      "hash": "d1022859134bbc5bcded372fc6a8f5d1a0ced76ab9399d760c51232fa1c49bac",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A30/164.bmp",
+      "group": "A30",
+      "label": 3,
+      "fold": 3,
+      "hash": "07d312990fc9d8660ec785942b90bf474de1a8a2fec7f26a51eab9ca76a134d5",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A30/165.bmp",
+      "group": "A30",
+      "label": 3,
+      "fold": 3,
+      "hash": "d26903d3654427b90d5006d6614b162d935c8a965e0744d85de8de3c1abfbdd8",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A30/166.bmp",
+      "group": "A30",
+      "label": 3,
+      "fold": 3,
+      "hash": "7f00370a2823757d128a094b732cae3f02f62a2251501ece2585e174019ae243",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A30/167.bmp",
+      "group": "A30",
+      "label": 3,
+      "fold": 3,
+      "hash": "ebc4e4fa84c65249c5d080894b73f82492dddcad48f87e7236586fd4e9d8d55e",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A30/168.bmp",
+      "group": "A30",
+      "label": 3,
+      "fold": 3,
+      "hash": "7e6691cffc4cdb3f8faef672d174ce422ac9a7e491e73ec637a0c34c77815a09",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A30/169.bmp",
+      "group": "A30",
+      "label": 3,
+      "fold": 3,
+      "hash": "95eb63928e61774dc5fcaab74f3432ad7738738c4dd7f15e9b1855aa2acf4673",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/A50/256.bmp",
+      "group": "A50",
+      "label": 3,
+      "fold": 0,
+      "hash": "910809eae868ffa8ea94811445fdafdc7b5bd08a2cc521d60771a3191f157707",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A50/257.bmp",
+      "group": "A50",
+      "label": 3,
+      "fold": 0,
+      "hash": "3f0da59b846388a84ab77ebda71e100b26ed185d5724bc5f9f0c018efbbca2c7",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A50/258.bmp",
+      "group": "A50",
+      "label": 3,
+      "fold": 0,
+      "hash": "932be1f408bb7e8785bf97ff8a019b95ddc92d5ae164b83ddf22a4dd5b32f993",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A50/259.bmp",
+      "group": "A50",
+      "label": 3,
+      "fold": 0,
+      "hash": "29414c99e0b80b4ddccdf7d66e74c59dc41c8b3fdca738d831c2f11cc08911cf",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A50/260.bmp",
+      "group": "A50",
+      "label": 3,
+      "fold": 0,
+      "hash": "bcca5a470982d18db4a79102e7151b282f619ecdeb9055fdcf94c72dbdfee191",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A50/261.bmp",
+      "group": "A50",
+      "label": 3,
+      "fold": 0,
+      "hash": "bb3134b9dff5313b994cfca00b6da6d3572f93ec4b01b9ee685ffc3c79cc5bf3",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A50/262.bmp",
+      "group": "A50",
+      "label": 3,
+      "fold": 0,
+      "hash": "6c6bef8f935e610abc39ec88cef4498f1b36b965c5972c9b0ba4592d29797712",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A50/263.bmp",
+      "group": "A50",
+      "label": 3,
+      "fold": 0,
+      "hash": "c52537018a123bad4189c3e6e7b1c3456e85ddd6dbd1f7433284fd62181b438d",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A50/264.bmp",
+      "group": "A50",
+      "label": 3,
+      "fold": 0,
+      "hash": "8c7fd5a19131e38fedcc17cc2083269119e29f2277d693e8ec3f7afaf397e704",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A50/265.bmp",
+      "group": "A50",
+      "label": 3,
+      "fold": 1,
+      "hash": "0d9711aa4b7efaf3d27f637ced3d7f6f2aa155f1cba79a931b2db21af01a1d63",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A50/266.bmp",
+      "group": "A50",
+      "label": 3,
+      "fold": 1,
+      "hash": "d0d3686ab746073af443f335003bdf9d15cb3596a36498f47dff16618df6f65d",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A50/267.bmp",
+      "group": "A50",
+      "label": 3,
+      "fold": 1,
+      "hash": "a4ab6e12fb75814a49f079a972c12a0c8fef0f7592c3a47240dcf61857a97a8a",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A50/268.bmp",
+      "group": "A50",
+      "label": 3,
+      "fold": 1,
+      "hash": "e765a5b8a0be7c5582c580ab482398efc1d160bbb2c8e10aa1ac25889e2ee384",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A50/269.bmp",
+      "group": "A50",
+      "label": 3,
+      "fold": 1,
+      "hash": "f15234210c42218b48653b6421ad7e25dd1a57d79cca914a79d210e2f81b1da1",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A50/270.bmp",
+      "group": "A50",
+      "label": 3,
+      "fold": 1,
+      "hash": "eae71076ddbe5145e4f00dcaa081e733871ac1762f65af7dd8a0399153911238",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A50/271.bmp",
+      "group": "A50",
+      "label": 3,
+      "fold": 1,
+      "hash": "25120ad91436d306a45c9507594d230b287ab6e4376647b53c7d1c6e2642b674",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A50/272.bmp",
+      "group": "A50",
+      "label": 3,
+      "fold": 1,
+      "hash": "8dde53fd2861b44f15973b602b930626fb6d67f4c6f8bdbc63465e7299f1527b",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A50/273.bmp",
+      "group": "A50",
+      "label": 3,
+      "fold": 1,
+      "hash": "4cbf2813dc2ad5f59e5ae26738e1c64897a84bcfb26f8ea93596ed20b7053b05",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A50/274.bmp",
+      "group": "A50",
+      "label": 3,
+      "fold": 2,
+      "hash": "20190377f70021829df7be3c81a14c3ba78fc86725ee1410650c85c2427fc3ad",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A50/275.bmp",
+      "group": "A50",
+      "label": 3,
+      "fold": 2,
+      "hash": "dad0bcf45a1392740cb2bde1826f460c0a0cc60fa49b7110d57b5cdcde324b2d",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A50/276.bmp",
+      "group": "A50",
+      "label": 3,
+      "fold": 2,
+      "hash": "fc778b3a7ae872adb06cacfb063201f9cdef71672af7534a14c7faeb7badffa6",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A50/277.bmp",
+      "group": "A50",
+      "label": 3,
+      "fold": 2,
+      "hash": "d7b3d7e5fdedc4f67679f6bee551f2f04015dc222d3ade5964251e7f9190e874",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A50/278.bmp",
+      "group": "A50",
+      "label": 3,
+      "fold": 2,
+      "hash": "4167ff6359db5124d1f3413826c7c6394531be6921ad44a423e5091dafa6f9c3",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A50/279.bmp",
+      "group": "A50",
+      "label": 3,
+      "fold": 2,
+      "hash": "0b2bbf056096a7b6a23e65b7108e158c0ae251bf447ea65bdea42126aed353d9",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A50/280.bmp",
+      "group": "A50",
+      "label": 3,
+      "fold": 2,
+      "hash": "b81382c00b371c1096ea84812d118770b2ff5b076c4797f4919344a0a71b71ce",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A50/281.bmp",
+      "group": "A50",
+      "label": 3,
+      "fold": 2,
+      "hash": "e30fd9ab26ee3035f7d218ccb3373692a96547db59af28ff4e61714d19a448ab",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A50/282.bmp",
+      "group": "A50",
+      "label": 3,
+      "fold": 2,
+      "hash": "dfc9af3732c6ce0360a52ab26e06b90ae44e3ecf338f55bf582b521d04480079",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A50/283.bmp",
+      "group": "A50",
+      "label": 3,
+      "fold": 3,
+      "hash": "54b2332fdb931d7404c932f93b025a3cafeb0f419cc5ef72ff533da4e078cf2c",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A50/284.bmp",
+      "group": "A50",
+      "label": 3,
+      "fold": 3,
+      "hash": "bd25131c12e4d62bede0864ee4f68e57eb86ad99e7bafd803ef046a9a1e1168d",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A50/285.bmp",
+      "group": "A50",
+      "label": 3,
+      "fold": 3,
+      "hash": "9538f8be9cb38138bbc5a7a3cd2953d4d7913d26c54d4e22386cbd32e6e488fd",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A50/286.bmp",
+      "group": "A50",
+      "label": 3,
+      "fold": 3,
+      "hash": "77d9b4382ed775796e640be18b78c169c0e8bf1e2aba2131ed4955bac581e904",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A50/287.bmp",
+      "group": "A50",
+      "label": 3,
+      "fold": 3,
+      "hash": "c72d1c873469d560247e85802d562995b42b6030bfa192e2919ccd2fd6654b91",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A50/288.bmp",
+      "group": "A50",
+      "label": 3,
+      "fold": 3,
+      "hash": "d03053a88f2584bcaa4c9132f7f21933bf14f2ba047792891f53c1768b066508",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A50/289.bmp",
+      "group": "A50",
+      "label": 3,
+      "fold": 3,
+      "hash": "82b3ee804b956f5a523619bdf0824be8f5462f1964ea0000ecdd183de51fe172",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/A50/290.bmp",
+      "group": "A50",
+      "label": 3,
+      "fold": 3,
+      "hash": "fe31da16b2a744d243e8b11f6cecc21a0051f00a1fb4d551948e808dccce5585",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/Fan/f068.bmp",
+      "group": "Fan",
+      "label": 1,
+      "fold": 0,
+      "hash": "0a668234f3a2d1913ffe1ee17f1356e968491d39f40e140786ac49dd42c4ca7f",
+      "predicted": 1
+    },
+    {
+      "path": "IR-Motor-bmp/Fan/f069.bmp",
+      "group": "Fan",
+      "label": 1,
+      "fold": 0,
+      "hash": "c87cc83c92abf41ad1210afd41af89b6946ee6dd38e33779549b6c838bb66402",
+      "predicted": 1
+    },
+    {
+      "path": "IR-Motor-bmp/Fan/f070.bmp",
+      "group": "Fan",
+      "label": 1,
+      "fold": 0,
+      "hash": "daed24ce9d6512417ab4ca0595d2e7a75ef5ef01b1815813a7c01d8a061c6231",
+      "predicted": 1
+    },
+    {
+      "path": "IR-Motor-bmp/Fan/f071.bmp",
+      "group": "Fan",
+      "label": 1,
+      "fold": 0,
+      "hash": "2f3c128d663f05833aa704827fe500a1fbc764b706803c8ae5cfe90beac3a14f",
+      "predicted": 1
+    },
+    {
+      "path": "IR-Motor-bmp/Fan/f072.bmp",
+      "group": "Fan",
+      "label": 1,
+      "fold": 0,
+      "hash": "440be7e54d00af8b8efa610b9376a3206a5dab895be067a272a4946d595ce621",
+      "predicted": 1
+    },
+    {
+      "path": "IR-Motor-bmp/Fan/f073.bmp",
+      "group": "Fan",
+      "label": 1,
+      "fold": 0,
+      "hash": "cca68a97131daf81d423881a581d25fec54d6e4c2a43c4f2429e61b1832dfb15",
+      "predicted": 1
+    },
+    {
+      "path": "IR-Motor-bmp/Fan/f074.bmp",
+      "group": "Fan",
+      "label": 1,
+      "fold": 0,
+      "hash": "8042f0a5eee1fb1dfe52b521f8ed87163198966fc46884cad469b13f34be6f39",
+      "predicted": 1
+    },
+    {
+      "path": "IR-Motor-bmp/Fan/f075.bmp",
+      "group": "Fan",
+      "label": 1,
+      "fold": 1,
+      "hash": "c61014c1b0163af7e96d5dbef88870aa1fa6d5703e5ecb6f571f82ab967abd9d",
+      "predicted": 1
+    },
+    {
+      "path": "IR-Motor-bmp/Fan/f076.bmp",
+      "group": "Fan",
+      "label": 1,
+      "fold": 1,
+      "hash": "879d8a7430511ce943dff821d24afccb89ed067025b7758112d85cbc46de3284",
+      "predicted": 1
+    },
+    {
+      "path": "IR-Motor-bmp/Fan/f077.bmp",
+      "group": "Fan",
+      "label": 1,
+      "fold": 1,
+      "hash": "c80586fe76ae2fef2fde9502648b557a6cf001cf17b62f7dfbc3aa0d797885bb",
+      "predicted": 1
+    },
+    {
+      "path": "IR-Motor-bmp/Fan/f078.bmp",
+      "group": "Fan",
+      "label": 1,
+      "fold": 1,
+      "hash": "0abc5f32d493fc0ce5e0417d5277cadf44f32dad0affffbe32a3f13ad5c5cbc1",
+      "predicted": 1
+    },
+    {
+      "path": "IR-Motor-bmp/Fan/f079.bmp",
+      "group": "Fan",
+      "label": 1,
+      "fold": 1,
+      "hash": "d4c9b498a02df63714a5da25e28a1709a4dfcf2822d4cb2eafd5bbf32d6d577a",
+      "predicted": 1
+    },
+    {
+      "path": "IR-Motor-bmp/Fan/f080.bmp",
+      "group": "Fan",
+      "label": 1,
+      "fold": 1,
+      "hash": "7e757858157506468d95daae1dd24932ae5e3b5ed9c381f44af7109791cd12a5",
+      "predicted": 1
+    },
+    {
+      "path": "IR-Motor-bmp/Fan/f081.bmp",
+      "group": "Fan",
+      "label": 1,
+      "fold": 1,
+      "hash": "c8edc418ad732be73483a9eedde410b1893bba91c6107a9c7d7c91a56690ff71",
+      "predicted": 1
+    },
+    {
+      "path": "IR-Motor-bmp/Fan/f082.bmp",
+      "group": "Fan",
+      "label": 1,
+      "fold": 2,
+      "hash": "90bc7e7f4fc119e63896ddb0ec6425f0ff7c0ca3a6909bbc59847f6de73e824d",
+      "predicted": 1
+    },
+    {
+      "path": "IR-Motor-bmp/Fan/f083.bmp",
+      "group": "Fan",
+      "label": 1,
+      "fold": 2,
+      "hash": "07b22d4ddce364546c28dea6d92327b1ac961024ea9dfe48c069f3f908a68aff",
+      "predicted": 1
+    },
+    {
+      "path": "IR-Motor-bmp/Fan/f084.bmp",
+      "group": "Fan",
+      "label": 1,
+      "fold": 2,
+      "hash": "684844b2ba5c087e8bb1992d93cf6fd831b4a3bf2a286dc8ce8100db94b70963",
+      "predicted": 1
+    },
+    {
+      "path": "IR-Motor-bmp/Fan/f085.bmp",
+      "group": "Fan",
+      "label": 1,
+      "fold": 2,
+      "hash": "958abe1e5b36ab6dbf6defbccf59235754225a8d728e1b159e153230dcd19728",
+      "predicted": 1
+    },
+    {
+      "path": "IR-Motor-bmp/Fan/f086.bmp",
+      "group": "Fan",
+      "label": 1,
+      "fold": 2,
+      "hash": "9ef03631fc2ed6563ab122dfdebc9183a1722bb85b11affa1cfd7ae955d6bd5b",
+      "predicted": 1
+    },
+    {
+      "path": "IR-Motor-bmp/Fan/f087.bmp",
+      "group": "Fan",
+      "label": 1,
+      "fold": 2,
+      "hash": "e1282f061f9c054bc9b8143f47aefa80d04a781314354c8765927295826e8aeb",
+      "predicted": 1
+    },
+    {
+      "path": "IR-Motor-bmp/Fan/f088.bmp",
+      "group": "Fan",
+      "label": 1,
+      "fold": 2,
+      "hash": "e925c5aa2f187833e07fb07f027d7617cc9ba7efcb0d51047f11ef3d8c184fb9",
+      "predicted": 1
+    },
+    {
+      "path": "IR-Motor-bmp/Fan/f089.bmp",
+      "group": "Fan",
+      "label": 1,
+      "fold": 3,
+      "hash": "5ad448a78cdeffd9090e4515114355ae464ade9127b7598cce1945adb898e6f1",
+      "predicted": 1
+    },
+    {
+      "path": "IR-Motor-bmp/Fan/f090.bmp",
+      "group": "Fan",
+      "label": 1,
+      "fold": 3,
+      "hash": "feb16095c56f002e487ce49a5ef5c2d52ac959d21b0d0b56e68fe3334a3eb021",
+      "predicted": 1
+    },
+    {
+      "path": "IR-Motor-bmp/Fan/f091.bmp",
+      "group": "Fan",
+      "label": 1,
+      "fold": 3,
+      "hash": "939d99493dbcccf284f7ccebf4eaf225a5e7f09f84df14abe2e57658115e6cd7",
+      "predicted": 1
+    },
+    {
+      "path": "IR-Motor-bmp/Fan/f092.bmp",
+      "group": "Fan",
+      "label": 1,
+      "fold": 3,
+      "hash": "16202b107dd0f6bfe178272d484474c65aa59621b99b32c9c710e12978aeb764",
+      "predicted": 1
+    },
+    {
+      "path": "IR-Motor-bmp/Fan/f093.bmp",
+      "group": "Fan",
+      "label": 1,
+      "fold": 3,
+      "hash": "a34e2f127c4ccb31990a1befe302038c9e5c949261790b1fd3d4a612d8280481",
+      "predicted": 1
+    },
+    {
+      "path": "IR-Motor-bmp/Fan/f094.bmp",
+      "group": "Fan",
+      "label": 1,
+      "fold": 3,
+      "hash": "53f6ed981d5fb3552a788e99b3cfd402997734e96181727b98e967c61fbb9c96",
+      "predicted": 1
+    },
+    {
+      "path": "IR-Motor-bmp/Fan/f095.bmp",
+      "group": "Fan",
+      "label": 1,
+      "fold": 3,
+      "hash": "42ed95593a82f2130a3cae7be76e110c1c89e1fa67fe439b342b781a6d7785c8",
+      "predicted": 1
+    },
+    {
+      "path": "IR-Motor-bmp/Noload/002.bmp",
+      "group": "Noload",
+      "label": 0,
+      "fold": 0,
+      "hash": "cd3577abfb6b6979970f05ef5a1939a74387b0b1e71f14ea7bef74cc4863ec44",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/Noload/003.bmp",
+      "group": "Noload",
+      "label": 0,
+      "fold": 0,
+      "hash": "5efaef52b31f85be8b3585fce6ec7f0b9beabc2bf056a5609d01e432c74b7989",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/Noload/004.bmp",
+      "group": "Noload",
+      "label": 0,
+      "fold": 0,
+      "hash": "54426ddd50272a743aedc9d09e2101ef66eb605e4c1124afd4e22ab198d9fe25",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/Noload/005.bmp",
+      "group": "Noload",
+      "label": 0,
+      "fold": 0,
+      "hash": "9ffd8c0124d76cb058347df52170f2886de0fa12168559075829d15e65120e32",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/Noload/006.bmp",
+      "group": "Noload",
+      "label": 0,
+      "fold": 0,
+      "hash": "0012f7c41dbb7ed56fe730cd40e79d1299b4b24540d718160ca4263e9a3ae901",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/Noload/007.bmp",
+      "group": "Noload",
+      "label": 0,
+      "fold": 0,
+      "hash": "2844c4aa2c5703ba64dc8b46abeded4d07fbaecc03959ea8e3783b5f69c5a4b3",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/Noload/008.bmp",
+      "group": "Noload",
+      "label": 0,
+      "fold": 0,
+      "hash": "736965f70ed0d48c1bde63fa265fba297f288f84ae1c54459ba322de5a6b5344",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/Noload/009.bmp",
+      "group": "Noload",
+      "label": 0,
+      "fold": 1,
+      "hash": "a8bd28d6aaf28defc0f52e6f5cf187d6743fbb4b2dc513907a2289c61735bd3d",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/Noload/010.bmp",
+      "group": "Noload",
+      "label": 0,
+      "fold": 1,
+      "hash": "54a6338428d9f14a64a2dbe27ac20f93a09e0c0da907a28ccb46e35cd4166171",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/Noload/011.bmp",
+      "group": "Noload",
+      "label": 0,
+      "fold": 1,
+      "hash": "d658e2dacab02f96fbd41fbc7c36f160276b2d2ab446fc2ffed70a9458e5f295",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/Noload/012.bmp",
+      "group": "Noload",
+      "label": 0,
+      "fold": 1,
+      "hash": "9507d4cbe77c467b6767417f13813a8a1729b524d97d9ae1f1a8d16fd69be047",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/Noload/013.bmp",
+      "group": "Noload",
+      "label": 0,
+      "fold": 1,
+      "hash": "79b8b2d4efc5757c3e2c45eb845bc83dc77a5403d0f6e4a89041ac05578bcb4a",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/Noload/014.bmp",
+      "group": "Noload",
+      "label": 0,
+      "fold": 1,
+      "hash": "6db03d1c1649cc93345cd131228530e1b07f63ab125aac9622d25db0f14c9ff9",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/Noload/015.bmp",
+      "group": "Noload",
+      "label": 0,
+      "fold": 2,
+      "hash": "55e313a38cae8626186f5da5ad91b7b63c007199c3d87b7716001f0994712a8e",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/Noload/016.bmp",
+      "group": "Noload",
+      "label": 0,
+      "fold": 2,
+      "hash": "1029ff1951ee063b072708cdef463c5b39d20c18101b35a706227c4212f25990",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/Noload/017.bmp",
+      "group": "Noload",
+      "label": 0,
+      "fold": 2,
+      "hash": "c3178f65c9bbbba1b1b75a4cb97f79ace90838d7bb48c463ac6d2b7dd68d77c6",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/Noload/018.bmp",
+      "group": "Noload",
+      "label": 0,
+      "fold": 2,
+      "hash": "7244504abe474516c994a504ff64f3859a9a7f49b4d05d050bd64e3378346c90",
+      "predicted": 3
+    },
+    {
+      "path": "IR-Motor-bmp/Noload/019.bmp",
+      "group": "Noload",
+      "label": 0,
+      "fold": 2,
+      "hash": "b306e96b50cf04ac7cc76d796d4838cb347d343c82b02322a9b0c3ffa74fd0a8",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/Noload/020.bmp",
+      "group": "Noload",
+      "label": 0,
+      "fold": 2,
+      "hash": "c2368cf79e7f1b9daf365ed247b86870446776dbf489fcd0131ca7c74059319b",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/Noload/021.bmp",
+      "group": "Noload",
+      "label": 0,
+      "fold": 3,
+      "hash": "0e61cacbb3d060aea13c50e36e638e7e3e01bbc875b85ba1681abe9c8c82fdc2",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/Noload/022.bmp",
+      "group": "Noload",
+      "label": 0,
+      "fold": 3,
+      "hash": "8cac8599c085a947ac6cbd4c3d663d748617829fdf4bf5a171f22f6532b53fcb",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/Noload/023.bmp",
+      "group": "Noload",
+      "label": 0,
+      "fold": 3,
+      "hash": "3a3ee4b3a63f559df287e6b0962c0e147fb226a83a9a3e24f0a6ec5960a2bae2",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/Noload/024.bmp",
+      "group": "Noload",
+      "label": 0,
+      "fold": 3,
+      "hash": "abfa6ac56e691c35de09578c243c1e8594a84ef23d1924f46e5f4164c486e923",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/Noload/025.bmp",
+      "group": "Noload",
+      "label": 0,
+      "fold": 3,
+      "hash": "e894873e0ef7697fdbe0bd860f0356913b7d341d9fc9be2f8db3731177584694",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/Noload/026.bmp",
+      "group": "Noload",
+      "label": 0,
+      "fold": 3,
+      "hash": "a5234e4d6df372e69051b658b39e10214ec65c91fb2971c8f55e2e99130796bd",
+      "predicted": 0
+    },
+    {
+      "path": "IR-Motor-bmp/Rotor-0/r030.bmp",
+      "group": "Rotor-0",
+      "label": 2,
+      "fold": 0,
+      "hash": "ae2c26b5f655beb7291536c7ae2f08daedf0a3b4b6272773eb8e037a167de292",
+      "predicted": 2
+    },
+    {
+      "path": "IR-Motor-bmp/Rotor-0/r031.bmp",
+      "group": "Rotor-0",
+      "label": 2,
+      "fold": 0,
+      "hash": "e732aeb4deadc5ff06c0b106feb8382607a4633433b2a1c195f0e128a5f0e191",
+      "predicted": 2
+    },
+    {
+      "path": "IR-Motor-bmp/Rotor-0/r032.bmp",
+      "group": "Rotor-0",
+      "label": 2,
+      "fold": 0,
+      "hash": "3a8000919df8dc4038b5562583730ed24a8815267e007875aa5b7b8d427faaab",
+      "predicted": 2
+    },
+    {
+      "path": "IR-Motor-bmp/Rotor-0/r033.bmp",
+      "group": "Rotor-0",
+      "label": 2,
+      "fold": 0,
+      "hash": "287b6fbdc7603cc1c8935c846d53ce5c599bca54f7b5cfd117c708b0dbfce00a",
+      "predicted": 2
+    },
+    {
+      "path": "IR-Motor-bmp/Rotor-0/r034.bmp",
+      "group": "Rotor-0",
+      "label": 2,
+      "fold": 0,
+      "hash": "4243645af788b0721e7dd7a98665318a728b17e7c054eecf874317ba575b930c",
+      "predicted": 2
+    },
+    {
+      "path": "IR-Motor-bmp/Rotor-0/r035.bmp",
+      "group": "Rotor-0",
+      "label": 2,
+      "fold": 0,
+      "hash": "d1ca888068ca3d5b1a18aa6734a29bc256f30dbbf53e40993d9141df15452d3d",
+      "predicted": 2
+    },
+    {
+      "path": "IR-Motor-bmp/Rotor-0/r036.bmp",
+      "group": "Rotor-0",
+      "label": 2,
+      "fold": 0,
+      "hash": "16b7bc4962dbf307c19156f2791511f44cf75649112e94321db453ba9771d59a",
+      "predicted": 2
+    },
+    {
+      "path": "IR-Motor-bmp/Rotor-0/r037.bmp",
+      "group": "Rotor-0",
+      "label": 2,
+      "fold": 0,
+      "hash": "f2059c0ca55acc8a8eb5d31f37ce0524b5b8fdef44e0fdadc6bf072edf8dc217",
+      "predicted": 2
+    },
+    {
+      "path": "IR-Motor-bmp/Rotor-0/r038.bmp",
+      "group": "Rotor-0",
+      "label": 2,
+      "fold": 1,
+      "hash": "8937930cb0e02e2ede222a39c60a55c388d5e51f33508694b8abd95f542b57fd",
+      "predicted": 2
+    },
+    {
+      "path": "IR-Motor-bmp/Rotor-0/r039.bmp",
+      "group": "Rotor-0",
+      "label": 2,
+      "fold": 1,
+      "hash": "43cd3deab47dc5abe84657f504bd97982e6a9a2219764a081b7d4f91e8d9df60",
+      "predicted": 2
+    },
+    {
+      "path": "IR-Motor-bmp/Rotor-0/r040.bmp",
+      "group": "Rotor-0",
+      "label": 2,
+      "fold": 1,
+      "hash": "21b4d01eabb869557aedc3a2a14fa69c78b22fc02422740604458643aeee0bf4",
+      "predicted": 2
+    },
+    {
+      "path": "IR-Motor-bmp/Rotor-0/r041.bmp",
+      "group": "Rotor-0",
+      "label": 2,
+      "fold": 1,
+      "hash": "f0268ce77b74adb56373e7a99b2d3c32edcff63dae04bc5ff476267d0f913338",
+      "predicted": 2
+    },
+    {
+      "path": "IR-Motor-bmp/Rotor-0/r042.bmp",
+      "group": "Rotor-0",
+      "label": 2,
+      "fold": 1,
+      "hash": "fa0da3cda28bd6604b10be442aa1fb59da38712ae8428d89c7072a2a11f9d011",
+      "predicted": 2
+    },
+    {
+      "path": "IR-Motor-bmp/Rotor-0/r043.bmp",
+      "group": "Rotor-0",
+      "label": 2,
+      "fold": 1,
+      "hash": "fbc8cf5fdbe843186b1efba41b126dd7673e0fed3c1392809a85dcd1211b6eaa",
+      "predicted": 2
+    },
+    {
+      "path": "IR-Motor-bmp/Rotor-0/r044.bmp",
+      "group": "Rotor-0",
+      "label": 2,
+      "fold": 1,
+      "hash": "39a8fede6cfff1e1369cd446ea4784b7bfdc2f99170fed4096d87475c47d8548",
+      "predicted": 2
+    },
+    {
+      "path": "IR-Motor-bmp/Rotor-0/r045.bmp",
+      "group": "Rotor-0",
+      "label": 2,
+      "fold": 2,
+      "hash": "f5498320b693d819ca94781750150833b9a72de1ba2de203e812b1015b40aef7",
+      "predicted": 2
+    },
+    {
+      "path": "IR-Motor-bmp/Rotor-0/r046.bmp",
+      "group": "Rotor-0",
+      "label": 2,
+      "fold": 2,
+      "hash": "efd04390457d567c265c27663838c3a29710b56fcc30c15e0d92bfcebafda794",
+      "predicted": 2
+    },
+    {
+      "path": "IR-Motor-bmp/Rotor-0/r047.bmp",
+      "group": "Rotor-0",
+      "label": 2,
+      "fold": 2,
+      "hash": "56736f73b8ce88914f9e4b7ebca41b52ae7bea1c74f9fe8be7d11bb6e7b0d2ec",
+      "predicted": 2
+    },
+    {
+      "path": "IR-Motor-bmp/Rotor-0/r048.bmp",
+      "group": "Rotor-0",
+      "label": 2,
+      "fold": 2,
+      "hash": "0cb4ab978973f2b3bf927af4396def0d9ab58770ea9f564868d29f3eb7ae33c2",
+      "predicted": 2
+    },
+    {
+      "path": "IR-Motor-bmp/Rotor-0/r049.bmp",
+      "group": "Rotor-0",
+      "label": 2,
+      "fold": 2,
+      "hash": "ba41d7bcb01ce16267842cc7c12301d7468efdb91785ee5a002a8671f49501d5",
+      "predicted": 2
+    },
+    {
+      "path": "IR-Motor-bmp/Rotor-0/r050.bmp",
+      "group": "Rotor-0",
+      "label": 2,
+      "fold": 2,
+      "hash": "79dae3aa1a55e7d0c4513748c0ff0017606f3110fcaa4cd51ea72f376c9c1fbc",
+      "predicted": 2
+    },
+    {
+      "path": "IR-Motor-bmp/Rotor-0/r051.bmp",
+      "group": "Rotor-0",
+      "label": 2,
+      "fold": 2,
+      "hash": "7fb19f97e048d71e55d7638aa64f20dad3d20f55c75d4aa44d4b87eaab46a722",
+      "predicted": 2
+    },
+    {
+      "path": "IR-Motor-bmp/Rotor-0/r052.bmp",
+      "group": "Rotor-0",
+      "label": 2,
+      "fold": 2,
+      "hash": "275b283741a47cf0394194b813bd64e3ce5a588668333a8d0daaaf691e0b33cd",
+      "predicted": 2
+    },
+    {
+      "path": "IR-Motor-bmp/Rotor-0/r053.bmp",
+      "group": "Rotor-0",
+      "label": 2,
+      "fold": 3,
+      "hash": "58b2b4632c2d75e0a0126f4f8974881b6c212dfd9ea6c3d3aa8901d9867f9026",
+      "predicted": 2
+    },
+    {
+      "path": "IR-Motor-bmp/Rotor-0/r054.bmp",
+      "group": "Rotor-0",
+      "label": 2,
+      "fold": 3,
+      "hash": "8b66f9d3302b9f870f67f02b7b8d1be413e098d78d688dbf85e3a89359c97067",
+      "predicted": 2
+    },
+    {
+      "path": "IR-Motor-bmp/Rotor-0/r055.bmp",
+      "group": "Rotor-0",
+      "label": 2,
+      "fold": 3,
+      "hash": "e61eeab0220cca56114d5898446fff6d74c0308f6aa3d51a2ee17b6c048d17d7",
+      "predicted": 2
+    },
+    {
+      "path": "IR-Motor-bmp/Rotor-0/r056.bmp",
+      "group": "Rotor-0",
+      "label": 2,
+      "fold": 3,
+      "hash": "8821b6ed4015ddd79b3f03cbdbb549dcb2eb69173e886eaded3dc31e2cd62140",
+      "predicted": 2
+    },
+    {
+      "path": "IR-Motor-bmp/Rotor-0/r057.bmp",
+      "group": "Rotor-0",
+      "label": 2,
+      "fold": 3,
+      "hash": "bb9849a626c858fe0d6f2ab025d2e81ad5cbba566ee1f831a953581f310c3009",
+      "predicted": 2
+    },
+    {
+      "path": "IR-Motor-bmp/Rotor-0/r058.bmp",
+      "group": "Rotor-0",
+      "label": 2,
+      "fold": 3,
+      "hash": "01d2ba9eda7a5af74b132e1062d5afee887c64dbe085bfdd79a022fb810ca319",
+      "predicted": 2
+    },
+    {
+      "path": "IR-Motor-bmp/Rotor-0/r059.bmp",
+      "group": "Rotor-0",
+      "label": 2,
+      "fold": 3,
+      "hash": "cc16a5478ad1915c328382c703a3744bba8f54c69b47fb0cbc93b189c0d4f83c",
+      "predicted": 2
+    }
+  ]
+}

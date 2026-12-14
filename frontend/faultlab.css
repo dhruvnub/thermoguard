@@ -1,0 +1,18 @@
+.faultlab{display:grid;gap:18px;min-width:0;grid-template-columns:minmax(0,1fr)}
+.faultlab .flgrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:18px}
+.faultlab .card{padding:22px;min-width:0;overflow:hidden}
+.faultlab .fltools{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.faultlab .fltools strong{margin-right:auto}
+.faultlab select{max-width:100%;padding:10px;border-radius:12px;border:1px solid #dedbe6;background:white}
+.faultlab .fltools button[aria-pressed=true]{background:#eadfff;color:#492a94}
+.faultlab img{width:100%;display:block;height:clamp(210px,32vh,380px);object-fit:contain;background:#09055a;border-radius:14px;margin:15px 0}
+.faultlab input[type=range]{flex:1;min-width:55px;accent-color:#8263dd}
+.faultlab p{font-size:14px;line-height:1.55;color:#696778;margin:14px 0 0}
+.faultlab small{color:#6950ac;font-weight:700;letter-spacing:.08em}
+.faultlab h2{font-size:clamp(23px,2vw,32px);letter-spacing:-.04em;margin:14px 0}
+.faultlab .fltag{background:#e7f7ef;color:#176340;padding:11px;border-radius:10px;font-size:14px}
+.faultlab .flmiss{background:#ffebe0;color:#993809}
+.flbar{margin:22px 0;font-size:14px}.flbar>div{display:flex;justify-content:space-between}.flbar>div+div{background:#f4f3f7;border-radius:8px;height:9px;margin-top:7px;overflow:hidden}
+.faultlab table{margin:10px 0 0;width:100%;min-width:345px;font-size:13px}.faultlab th,.faultlab td{padding:8px;text-align:left;white-space:nowrap}
+.faultlab a{color:#6943b1}
+@media(max-width:980px){.faultlab .flgrid{grid-template-columns:minmax(0,1fr)}.faultlab .card{padding:15px}}

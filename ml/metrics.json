@@ -1,0 +1,214 @@
+{
+  "sha256": "c327b9fed107963e91318591d7ba84ead6d1e4966729b42c5870521c4055cda8",
+  "images": 488,
+  "unique_frames": 488,
+  "deployed_holdout": "ML",
+  "NL": {
+    "accuracy": 0.536144578313253,
+    "balanced_accuracy": 0.49444444444444446,
+    "confusion": [
+      [
+        89,
+        1
+      ],
+      [
+        76,
+        0
+      ]
+    ],
+    "report": {
+      "Healthy bearing pattern": {
+        "precision": 0.5393939393939394,
+        "recall": 0.9888888888888889,
+        "f1-score": 0.6980392156862745,
+        "support": 90.0
+      },
+      "Possible bearing corrosion": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 76.0
+      },
+      "accuracy": 0.536144578313253,
+      "macro avg": {
+        "precision": 0.2696969696969697,
+        "recall": 0.49444444444444446,
+        "f1-score": 0.34901960784313724,
+        "support": 166.0
+      },
+      "weighted avg": {
+        "precision": 0.2924424972617744,
+        "recall": 0.536144578313253,
+        "f1-score": 0.3784549964564139,
+        "support": 166.0
+      }
+    }
+  },
+  "ML": {
+    "accuracy": 0.968944099378882,
+    "balanced_accuracy": 0.9688175362766286,
+    "confusion": [
+      [
+        80,
+        2
+      ],
+      [
+        3,
+        76
+      ]
+    ],
+    "report": {
+      "Healthy bearing pattern": {
+        "precision": 0.963855421686747,
+        "recall": 0.975609756097561,
+        "f1-score": 0.9696969696969697,
+        "support": 82.0
+      },
+      "Possible bearing corrosion": {
+        "precision": 0.9743589743589743,
+        "recall": 0.9620253164556962,
+        "f1-score": 0.9681528662420382,
+        "support": 79.0
+      },
+      "accuracy": 0.968944099378882,
+      "macro avg": {
+        "precision": 0.9691071980228607,
+        "recall": 0.9688175362766286,
+        "f1-score": 0.968924917969504,
+        "support": 161.0
+      },
+      "weighted avg": {
+        "precision": 0.9690093388364734,
+        "recall": 0.968944099378882,
+        "f1-score": 0.9689393040265375,
+        "support": 161.0
+      }
+    }
+  },
+  "healthy_example": "Induction Motor-Thermal Images/HML/FLIR0730.jpg",
+  "corroded_example": "Induction Motor-Thermal Images/CML/FLIR0510.jpg",
+  "FL": {
+    "accuracy": 0.9254658385093167,
+    "balanced_accuracy": 0.90625,
+    "confusion": [
+      [
+        107,
+        5
+      ],
+      [
+        7,
+        42
+      ]
+    ],
+    "report": {
+      "Healthy bearing pattern": {
+        "precision": 0.9385964912280702,
+        "recall": 0.9553571428571429,
+        "f1-score": 0.9469026548672567,
+        "support": 112.0
+      },
+      "Possible bearing corrosion": {
+        "precision": 0.8936170212765957,
+        "recall": 0.8571428571428571,
+        "f1-score": 0.875,
+        "support": 49.0
+      },
+      "accuracy": 0.9254658385093167,
+      "macro avg": {
+        "precision": 0.916106756252333,
+        "recall": 0.90625,
+        "f1-score": 0.9109513274336283,
+        "support": 161.0
+      },
+      "weighted avg": {
+        "precision": 0.9249070873297954,
+        "recall": 0.9254658385093167,
+        "f1-score": 0.9250192381685264,
+        "support": 161.0
+      }
+    }
+  },
+  "pooled": {
+    "accuracy": 0.8073770491803278,
+    "balanced_accuracy": 0.7751311792322564,
+    "confusion": [
+      [
+        276,
+        8
+      ],
+      [
+        86,
+        118
+      ]
+    ],
+    "report": {
+      "Healthy bearing pattern": {
+        "precision": 0.7624309392265194,
+        "recall": 0.971830985915493,
+        "f1-score": 0.8544891640866873,
+        "support": 284.0
+      },
+      "Possible bearing corrosion": {
+        "precision": 0.9365079365079365,
+        "recall": 0.5784313725490197,
+        "f1-score": 0.7151515151515152,
+        "support": 204.0
+      },
+      "accuracy": 0.8073770491803278,
+      "macro avg": {
+        "precision": 0.849469437867228,
+        "recall": 0.7751311792322564,
+        "f1-score": 0.7848203396191012,
+        "support": 488.0
+      },
+      "weighted avg": {
+        "precision": 0.8352008315326855,
+        "recall": 0.8073770491803278,
+        "f1-score": 0.7962414583842793,
+        "support": 488.0
+      }
+    }
+  },
+  "left_margin_control": {
+    "accuracy": 0.680327868852459,
+    "balanced_accuracy": 0.6811654239160453,
+    "confusion": [
+      [
+        192,
+        92
+      ],
+      [
+        64,
+        140
+      ]
+    ],
+    "report": {
+      "Healthy bearing pattern": {
+        "precision": 0.75,
+        "recall": 0.676056338028169,
+        "f1-score": 0.7111111111111111,
+        "support": 284.0
+      },
+      "Possible bearing corrosion": {
+        "precision": 0.603448275862069,
+        "recall": 0.6862745098039216,
+        "f1-score": 0.6422018348623854,
+        "support": 204.0
+      },
+      "accuracy": 0.680327868852459,
+      "macro avg": {
+        "precision": 0.6767241379310345,
+        "recall": 0.6811654239160453,
+        "f1-score": 0.6766564729867482,
+        "support": 488.0
+      },
+      "weighted avg": {
+        "precision": 0.688736574335783,
+        "recall": 0.680327868852459,
+        "f1-score": 0.6823047743186111,
+        "support": 488.0
+      }
+    }
+  },
+  "accepted_holdouts": 161
+}
